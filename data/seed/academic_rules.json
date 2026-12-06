@@ -1,0 +1,33 @@
+{
+  "semester_credit_caps": {
+    "min_credits_per_semester": 14,
+    "max_credits_per_semester": 23,
+    "max_credits_with_permission": 28,
+    "total_program_credits": 160
+  },
+  "minor_cgpa_cutoffs": {
+    "minor_min_cgpa": null,
+    "minor_credits_required": "15-16",
+    "minor_must_be_outside_primary_major": true
+  },
+  "related_cgpa_cutoffs": {
+    "interdisciplinary_dual_degree_upgrade_min_cgpa": 7.0
+  },
+  "backlog_limits": {
+    "max_backlogs_allowed": null,
+    "backlog_credit_rules": null
+  },
+  "nptel_credit_transfer": {
+    "max_online_credits_total": 15,
+    "applies_to": ["program electives", "open electives"],
+    "requires_approval": "Department UG Committee (DUC) and HoD",
+    "allowed_only_if": [
+      "course is not floated in the institute and DUC/HoD approves",
+      "course is floated but the student is not resident on campus that semester"
+    ],
+    "counted_in_cgpa": false,
+    "grade_shown_as": "OP/OF",
+    "min_grade_or_score_required": null,
+    "nptel_credits_per_course_mapping": null
+  }
+}

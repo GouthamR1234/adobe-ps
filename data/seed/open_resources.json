@@ -1,0 +1,29 @@
+resource_id,title,platform,skill_id,format,estimated_hours,url
+RES_01,Real Analysis I (18.100A),MIT OCW,SK_REAL_ANALYSIS,Lecture Notes+Problem Sets,36,https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/
+RES_02,Linear Algebra (18.06 - Gilbert Strang),MIT OCW,SK_LINALG,Video+Notes,30,https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
+RES_03,Probability and Random Variables,NPTEL,SK_PROB_STOCH,Video+Quiz,28,https://nptel.ac.in/courses/111102111
+RES_04,Introduction to Probability and Statistics (18.05),MIT OCW,SK_STATS_INF,Interactive Notes+Problem Sets,32,https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/
+RES_05,Differential Equations (18.03),MIT OCW,SK_DIFF_EQ,Video+Notes,30,https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/
+RES_06,Numerical Methods,NPTEL,SK_NUM_METHODS,Video+Quiz,24,https://nptel.ac.in/courses/111107105
+RES_07,Convex Optimization (EE364a - Stephen Boyd),Stanford Online,SK_OPTIMIZATION,Video+Textbook,35,https://web.stanford.edu/~boyd/cvxbook/
+RES_08,Mathematics for Computer Science (6.042J),MIT OCW,SK_DM_COMB,Video+Textbook,32,https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/
+RES_09,Theory of Computation,NPTEL,SK_TOC_COMP,Video+Quiz,26,https://nptel.ac.in/courses/106104028
+RES_10,Cryptography and Network Security,NPTEL,SK_CRYPTO_NUM,Video+Quiz,28,https://nptel.ac.in/courses/106105162
+RES_11,Programming in Python (CS50P),Harvard OpenCourseWare,SK_PROG,Video+Hands-on,24,https://cs50.harvard.edu/python/
+RES_12,Programming Data Structures and Algorithms using Python,NPTEL,SK_DSA,Video+Quiz,24,https://nptel.ac.in/courses/106106145
+RES_13,SQLBolt Interactive Database Lessons,SQLBolt,SK_DB,Hands-on,6,https://sqlbolt.com/
+RES_14,Operating System Engineering (6.828),MIT OCW,SK_OS,Lecture Notes+Labs,36,https://ocw.mit.edu/courses/6-828-operating-system-engineering-fall-2012/
+RES_15,Computer Networks and Internet Protocol,NPTEL,SK_NET,Video+Quiz,26,https://nptel.ac.in/courses/106105183
+RES_16,Software Engineering,NPTEL,SK_SWE,Video+Case Studies,24,https://nptel.ac.in/courses/106105182
+RES_17,Compiler Design,NPTEL,SK_COMPILERS,Video+Quiz,28,https://nptel.ac.in/courses/106104123
+RES_18,Machine Learning (CS229),Stanford Online,SK_ML,Video+Lecture Notes,36,https://cs229.stanford.edu/
+RES_19,Practical Deep Learning for Coders,fast.ai,SK_DL,Video+Hands-on,30,https://course.fast.ai/
+RES_20,Topics in Mathematics with Applications in Finance (18.S096),MIT OCW,SK_FIN_MATH,Video+Notes,30,https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/
+RES_21,How to Read a Paper (S. Keshav Guide),University of Waterloo OER,SK_RES_LIT,Reading Guide,4,https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf
+RES_22,Technical Writing and Research Methodology,NPTEL,SK_TECH_WRITE,Video+Assignments,16,https://nptel.ac.in/courses/109106094
+RES_23,Introduction to Computational Thinking and Data Science (6.0002),MIT OCW,SK_SIM_MODEL,Video+Hands-on,24,https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016/
+RES_24,Principles of Macroeconomics & Indian Economic Development,NCERT / SWAYAM,SK_ECON_POL,Textbooks+Notes,25,https://ncert.nic.in/textbook.php
+RES_25,Modern Indian History and Constitution of India,NCERT / SWAYAM,SK_HIST_SOC,Textbooks+Notes,30,https://ncert.nic.in/textbook.php
+RES_26,Ethics Integrity and Aptitude in Public Administration,NPTEL,SK_ETHICS_APT,Video+Case Studies,18,https://nptel.ac.in/courses/109104068
+RES_27,Product Design and Development (15.783J),MIT OCW,SK_PROD_DES,Lecture Notes+Projects,22,https://ocw.mit.edu/courses/15-783j-product-design-and-development-spring-2006/
+RES_28,Entrepreneurship 101: Who is Your Customer?,MIT OCW,SK_ENTR_FIN,Video+Case Studies,18,https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/
