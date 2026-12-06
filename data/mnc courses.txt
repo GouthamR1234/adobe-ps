@@ -1,0 +1,160 @@
+Skip to content
+Facebook
+Twitter
+Linkedin
+Email
+Login
+Password Reset
+Department of Mathematics
+Home
+About
+Program / Courses
+People
+Research
+Facilities
+संkhγα
+Events
+Other Info
+Contact
+Department of Mathematics
+Home
+About
+Program / Courses
+People
+Research
+Facilities
+संkhγα
+Events
+Other Info
+Contact
+B.Tech. in Mathematics and Computing
+The department offers a four-year B.Tech. program in Mathematics and Computing, which commenced in the academic year 2019–2020 and currently has a total student strength of 235. Admission to the program is through JEE (Advanced), ensuring a highly competitive and talented student cohort.
+
+This program is designed to build a strong foundation in mathematics, statistics, and computer science, with an emphasis on analytical thinking and algorithmic problem-solving. A distinctive focus is placed on artificial intelligence, and data science, approached through the rigorous lenses of mathematical modeling, statistical inference, and computational methods.
+
+From the initial semesters, students are immersed in core subjects such as calculus, linear algebra, probability and statistics, optimization, programming, machine learning etc, which form the backbone of modern AI and data-driven technologies. A wide range of industry-relevant electives is offered in advanced topics like deep learning, mathematical image processing, data mining, computer architecture, and more, enabling students to specialize and stay aligned with current technological trends.
+
+Graduates of this program are equipped not only with strong engineering and technical expertise, but also with a solid mathematical foundation, making them uniquely positioned for careers in research, data-driven industries, software development, and advanced studies.
+
+Semester-Wise Course Structure
+Semester-I
+Sr.	Course Code	Course Name	Credits
+1.	MA101	Calculus	4 (3-1-0-6)
+2.	PH101
+CY101	Physics for Engineers
+Chemistry for Engineers	6 (3-1-4-10)
+5 (3-1-2-8)
+3.	###	GEN Engg (Introduction to Computer Programming & Data Structure)	4.5
+4.	###	Tinkering Lab(includes 3D printing) GEN ENGG	2
+5.	###	HSS I	3
+6.	###	NSO/NSS/NCC	1
+7.	###	Life Skills-I	1
+Total Credits:	20.5 to 21.5
+Semester-II
+Sr.	Course Code	Course Name	Credits
+1.	MA103	Linear Algebra and Ordinary Differential Equations	4 (3-1-0-6)
+2.	PH101
+CY101	Physics for Engineers
+Chemistry for Engineers	6 (3-1-4-10)
+5 (3-1-2-8)
+3.	###	GEN ENGG ( AI100 - Introduction to Data Science & AI)	4
+4.	MA104	Discrete Mathematics	4
+5.	###	HSS II	3
+6.	###	NSO/NSS/NCC	1
+7.	###	Life Skills-II	1
+Total Credits:	22 to 23
+Semester-III
+Sr.	Course Code	Course Name	Credits
+1.	MA201	Probability and Statistics	4
+2.	MA411	Real Analysis	4
+3.	###	Data structure	5
+4.	###	Signals and Systems	4
+5.	###	HSS III	3
+6.	###	NSO/NSS/NCC	1
+Total Credits:	21
+Semester-IV
+Sr.	Course Code	Course Name	Credits
+1.	MA204	Introduction to Numerical Analysis	4
+2.	MA205	Computational Lab	2
+3.	MA426	Theory of Computation	4
+4.	###	Mathematical Principles of Data Science	3
+5.	###	Computational Lab III	2
+6.	###	Database	5
+7.	###	HSS IV	3
+8.	###	NSO/NSS/NCC	1
+Total Credits:	24
+Semester-V
+Sr.	Course Code	Course Name	Credits
+1.	MA514	Analysis & Design of Algorithms	4
+2.	MA301	Computational Algebra	4
+3.	MA302	Optimization Techniques	4
+4.	MA302	Computational Lab II	2
+5.	###	ML / AI (3-0-2)	4
+6.	###	Program Electives	3 or 4
+Total Credits:	21 to 22
+Semester-VI
+Sr.	Course Code	Course Name	Credits
+1.	###	Deep Learning (3-0-2)	4
+2.	###	Program Elective	3 to 8
+3.	###	Open Electives	6 to 8
+4.	###	Minor Project (Capstone)	4
+Total Credits:	17 to 24
+Summer Vacation Course following Semester 6
+Sr.	Course Code	Course Name	Credits
+1.	###	Summer Internship (During the summer after VI semester)	6
+Credits:	6
+Semester-VII
+Sr.	Course Code	Course Name	Credits
+1.	###	Program Electives	3 to 4
+2.	###	Open Electives	6 to 8
+3.	###	Major Project I	5
+Total Credits:	14 to 17
+Semester-VIII
+Sr.	Course Code	Course Name	Credits
+1.	###	Program Electives	3 to 4
+2.	###	Open Electives	6 to 8
+3.	###	Major Project II with Dissertation	6
+Total Credits:	15 to 18
+Note: Course Code ### will be updated soon.
+B.Tech. Math & Computing Core Courses from Maths Department
+MA101 Calculus
+MA102 Linear Algebra, Integral Transforms and Special Functions
+MA103 Linear Algebra and Ordinary Differential Equations
+MA104 Discrete Mathematics
+CS101 Discrete Mathematical Structures *
+MA411 Real Analysis
+EE201 Signals and Systems *
+MA201 Differential Equations
+MA202 Probability and Statistics
+MA204 Introduction to Numerical Analysis
+Database *
+MA205 Computing Lab
+MA301 Computational Algebra
+MA302 Optimization Techniques
+MA303 Computing Lab-II
+MA426 Theory of computation
+MA514 Analysis & Design of Algorithms
+MA515 Foundations of Data Science
+ML / AI *
+Deep Learning *
+Elective Courses from Maths Department
+
+
+
+The Department of Mathematics was established in 2009 with the mission to advance interdisciplinary research and deliver high-quality education in emerging areas of mathematical sciences.
+
+Address:
+Office: C-310, 3rd floor, Block-C, SAB Building,
+Indian Institute of Technology Ropar,
+Rupnagar, Punjab, India, Pin-140001
+
+Phone
+(+91)-1881 23 2326
+Email
+office-ma-1@iitrpr.ac.in
+
+Copyright © 2026 Department of Mathematics
+
+Website Design & Developed By lotusdesignlabs
+
+Scroll to Top
