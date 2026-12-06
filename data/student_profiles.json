@@ -1,0 +1,4842 @@
+[
+  {
+    "student_id": "S1001",
+    "name": "Arjun Nair",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 3,
+    "cgpa": 7.46,
+    "backlogs": 0,
+    "archetype_tag": "Quant_Data_Aspirant",
+    "edge_case_tag": "interest_evidence_mismatch",
+    "completed_courses": [
+      {
+        "course_code": "MA515",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA302",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Quantitative Analyst / Data Scientist",
+      "timeline_semesters": 6,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "score": 0.75,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.76,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.32,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "score": 0.38,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 13,
+      "avoid_pairs": [],
+      "preferences": [
+        "case_studies",
+        "problem_sets"
+      ]
+    }
+  },
+  {
+    "student_id": "S1002",
+    "name": "Ananya Gupta",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 7,
+    "cgpa": 8.99,
+    "backlogs": 0,
+    "archetype_tag": "Higher_Studies_Research",
+    "edge_case_tag": "interest_evidence_mismatch",
+    "completed_courses": [
+      {
+        "course_code": "TBD201",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA630",
+        "grade": "B+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "MS / PhD in Computer Science or Applied Math",
+      "timeline_semesters": 2,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DL",
+        "score": 0.77,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "score": 0.89,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.34,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.3,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 14,
+      "avoid_pairs": [
+        [
+          "MA617",
+          "TBD601"
+        ]
+      ],
+      "preferences": [
+        "research_papers",
+        "lecture_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1003",
+    "name": "Siddharth Nair",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 6,
+    "cgpa": 8.29,
+    "backlogs": 0,
+    "archetype_tag": "UPSC_Civil_Services",
+    "edge_case_tag": "interest_evidence_mismatch",
+    "completed_courses": [
+      {
+        "course_code": "MA621",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "EE201",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA426",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA411",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA615",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD101",
+        "grade": "B+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "UPSC Civil Services (Mathematics / Economics Optional)",
+      "timeline_semesters": 3,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "score": 0.82,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "score": 0.88,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.31,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.34,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 8,
+      "avoid_pairs": [],
+      "preferences": [
+        "textbooks",
+        "structured_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1004",
+    "name": "Kavya Joshi",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 4,
+    "cgpa": 7.24,
+    "backlogs": 0,
+    "archetype_tag": "Startup_Founder",
+    "edge_case_tag": "interest_evidence_mismatch",
+    "completed_courses": [
+      {
+        "course_code": "TBD602",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD402",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA614",
+        "grade": "A+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Build and Launch a Tech Startup",
+      "timeline_semesters": 5,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_PROD_DES",
+        "score": 0.87,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "score": 0.81,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.29,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.44,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 12,
+      "avoid_pairs": [],
+      "preferences": [
+        "project_based",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1005",
+    "name": "Ananya Joshi",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 5,
+    "cgpa": 9.19,
+    "backlogs": 0,
+    "archetype_tag": "SDE_Aspirant",
+    "edge_case_tag": "interest_evidence_mismatch",
+    "completed_courses": [
+      {
+        "course_code": "TBD105",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD601",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD104",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD405",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA630",
+        "grade": "A",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Software Engineering (SDE) Role",
+      "timeline_semesters": 4,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.83,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_SWE",
+        "score": 0.76,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.29,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.3,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 13,
+      "avoid_pairs": [],
+      "preferences": [
+        "hands_on_coding",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1006",
+    "name": "Kavya Nair",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 5,
+    "cgpa": 7.43,
+    "backlogs": 0,
+    "archetype_tag": "Quant_Data_Aspirant",
+    "edge_case_tag": "borderline_cgpa",
+    "completed_courses": [
+      {
+        "course_code": "TBD501",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA102",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD101",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD602",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA616",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Quantitative Analyst / Data Scientist",
+      "timeline_semesters": 4,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "score": 0.5,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.68,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.79,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "score": 0.87,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 8,
+      "avoid_pairs": [],
+      "preferences": [
+        "case_studies",
+        "problem_sets"
+      ]
+    }
+  },
+  {
+    "student_id": "S1007",
+    "name": "Arjun Iyer",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 8,
+    "cgpa": 7.37,
+    "backlogs": 0,
+    "archetype_tag": "Higher_Studies_Research",
+    "edge_case_tag": "borderline_cgpa",
+    "completed_courses": [
+      {
+        "course_code": "TBD201",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA101",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA614",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA639",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA102",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA205",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA635",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD301",
+        "grade": "C",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "MS / PhD in Computer Science or Applied Math",
+      "timeline_semesters": 1,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DL",
+        "score": 0.62,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "score": 0.52,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.8,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.8,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 13,
+      "avoid_pairs": [
+        [
+          "MA636",
+          "TBD202"
+        ]
+      ],
+      "preferences": [
+        "research_papers",
+        "lecture_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1008",
+    "name": "Ananya Menon",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 8,
+    "cgpa": 7.45,
+    "backlogs": 0,
+    "archetype_tag": "UPSC_Civil_Services",
+    "edge_case_tag": "borderline_cgpa",
+    "completed_courses": [
+      {
+        "course_code": "MA622",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA632",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA718",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA633",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD102",
+        "grade": "A+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "UPSC Civil Services (Mathematics / Economics Optional)",
+      "timeline_semesters": 1,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "score": 0.65,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "score": 0.56,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.62,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.57,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 8,
+      "avoid_pairs": [],
+      "preferences": [
+        "textbooks",
+        "structured_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1009",
+    "name": "Aarav Verma",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 4,
+    "cgpa": 7.39,
+    "backlogs": 0,
+    "archetype_tag": "Startup_Founder",
+    "edge_case_tag": "borderline_cgpa",
+    "completed_courses": [
+      {
+        "course_code": "TBD401",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD103",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA636",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Build and Launch a Tech Startup",
+      "timeline_semesters": 5,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_PROD_DES",
+        "score": 0.55,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "score": 0.52,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.69,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.69,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 7,
+      "avoid_pairs": [],
+      "preferences": [
+        "project_based",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1010",
+    "name": "Arjun Joshi",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 8,
+    "cgpa": 7.36,
+    "backlogs": 0,
+    "archetype_tag": "SDE_Aspirant",
+    "edge_case_tag": "borderline_cgpa",
+    "completed_courses": [
+      {
+        "course_code": "MA616",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA515",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD405",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "EE201",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA303",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD602",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD402",
+        "grade": "A+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Software Engineering (SDE) Role",
+      "timeline_semesters": 1,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.61,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_SWE",
+        "score": 0.72,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.73,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.57,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 8,
+      "avoid_pairs": [],
+      "preferences": [
+        "hands_on_coding",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1011",
+    "name": "Ananya Patel",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 5,
+    "cgpa": 5.99,
+    "backlogs": 2,
+    "archetype_tag": "Quant_Data_Aspirant",
+    "edge_case_tag": "backlog_student",
+    "completed_courses": [
+      {
+        "course_code": "TBD202",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA623",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Quantitative Analyst / Data Scientist",
+      "timeline_semesters": 4,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "score": 0.57,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.7,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.44,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "score": 0.43,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 16,
+      "weekly_hours_available": 14,
+      "avoid_pairs": [],
+      "preferences": [
+        "case_studies",
+        "problem_sets"
+      ]
+    }
+  },
+  {
+    "student_id": "S1012",
+    "name": "Rohan Reddy",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 6,
+    "cgpa": 6.37,
+    "backlogs": 1,
+    "archetype_tag": "Higher_Studies_Research",
+    "edge_case_tag": "backlog_student",
+    "completed_courses": [
+      {
+        "course_code": "MA205",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA204",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA637",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA709",
+        "grade": "C+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "MS / PhD in Computer Science or Applied Math",
+      "timeline_semesters": 3,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DL",
+        "score": 0.52,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "score": 0.55,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.47,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.49,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 16,
+      "weekly_hours_available": 7,
+      "avoid_pairs": [
+        [
+          "TBD102",
+          "TBD405"
+        ]
+      ],
+      "preferences": [
+        "research_papers",
+        "lecture_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1013",
+    "name": "Kavya Nair",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 5,
+    "cgpa": 6.35,
+    "backlogs": 1,
+    "archetype_tag": "UPSC_Civil_Services",
+    "edge_case_tag": "backlog_student",
+    "completed_courses": [
+      {
+        "course_code": "TBD404",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD601",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA625",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD103",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "UPSC Civil Services (Mathematics / Economics Optional)",
+      "timeline_semesters": 4,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "score": 0.58,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "score": 0.69,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.36,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.44,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 16,
+      "weekly_hours_available": 8,
+      "avoid_pairs": [],
+      "preferences": [
+        "textbooks",
+        "structured_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1014",
+    "name": "Diya Menon",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 3,
+    "cgpa": 5.71,
+    "backlogs": 2,
+    "archetype_tag": "Startup_Founder",
+    "edge_case_tag": "backlog_student",
+    "completed_courses": [
+      {
+        "course_code": "TBD405",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA622",
+        "grade": "A",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Build and Launch a Tech Startup",
+      "timeline_semesters": 6,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_PROD_DES",
+        "score": 0.61,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "score": 0.64,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.41,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.55,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 16,
+      "weekly_hours_available": 7,
+      "avoid_pairs": [],
+      "preferences": [
+        "project_based",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1015",
+    "name": "Arjun Menon",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 6,
+    "cgpa": 6.35,
+    "backlogs": 1,
+    "archetype_tag": "SDE_Aspirant",
+    "edge_case_tag": "backlog_student",
+    "completed_courses": [
+      {
+        "course_code": "TBD101",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA515",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "AI100",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD602",
+        "grade": "C",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Software Engineering (SDE) Role",
+      "timeline_semesters": 3,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.59,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_SWE",
+        "score": 0.67,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.52,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.45,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 16,
+      "weekly_hours_available": 13,
+      "avoid_pairs": [
+        [
+          "MA204",
+          "MA302"
+        ]
+      ],
+      "preferences": [
+        "hands_on_coding",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1016",
+    "name": "Vikram Sharma",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 3,
+    "cgpa": 8.88,
+    "backlogs": 0,
+    "archetype_tag": "Quant_Data_Aspirant",
+    "edge_case_tag": "heavy_constraints_goal_switch",
+    "completed_courses": [
+      {
+        "course_code": "TBD201",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA632",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA630",
+        "grade": "A+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Quantitative Analyst / Data Scientist",
+      "timeline_semesters": 6,
+      "previous_goal": "Higher Studies (MS)",
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "score": 0.52,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.72,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.85,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "score": 0.73,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 16,
+      "weekly_hours_available": 5,
+      "avoid_pairs": [
+        [
+          "MA622",
+          "TBD105"
+        ]
+      ],
+      "preferences": [
+        "case_studies",
+        "problem_sets"
+      ]
+    }
+  },
+  {
+    "student_id": "S1017",
+    "name": "Karthik Patel",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 3,
+    "cgpa": 7.78,
+    "backlogs": 0,
+    "archetype_tag": "Higher_Studies_Research",
+    "edge_case_tag": "heavy_constraints_goal_switch",
+    "completed_courses": [
+      {
+        "course_code": "MA620",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD303",
+        "grade": "A",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "MS / PhD in Computer Science or Applied Math",
+      "timeline_semesters": 6,
+      "previous_goal": "Higher Studies (MS)",
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DL",
+        "score": 0.67,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "score": 0.59,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.73,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.84,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 16,
+      "weekly_hours_available": 5,
+      "avoid_pairs": [
+        [
+          "AI100",
+          "TBD404"
+        ]
+      ],
+      "preferences": [
+        "research_papers",
+        "lecture_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1018",
+    "name": "Rohan Patel",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 6,
+    "cgpa": 7.28,
+    "backlogs": 0,
+    "archetype_tag": "UPSC_Civil_Services",
+    "edge_case_tag": "heavy_constraints_goal_switch",
+    "completed_courses": [
+      {
+        "course_code": "MA628",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD405",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD602",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD201",
+        "grade": "A+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "UPSC Civil Services (Mathematics / Economics Optional)",
+      "timeline_semesters": 3,
+      "previous_goal": "Higher Studies (MS)",
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "score": 0.71,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "score": 0.56,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.82,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.7,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 16,
+      "weekly_hours_available": 5,
+      "avoid_pairs": [
+        [
+          "MA608",
+          "TBD403"
+        ]
+      ],
+      "preferences": [
+        "textbooks",
+        "structured_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1019",
+    "name": "Ananya Sharma",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 8,
+    "cgpa": 7.88,
+    "backlogs": 0,
+    "archetype_tag": "Startup_Founder",
+    "edge_case_tag": "heavy_constraints_goal_switch",
+    "completed_courses": [
+      {
+        "course_code": "MA426",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD650",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA617",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA717",
+        "grade": "B+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Build and Launch a Tech Startup",
+      "timeline_semesters": 1,
+      "previous_goal": "Higher Studies (MS)",
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_PROD_DES",
+        "score": 0.73,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "score": 0.53,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.87,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.61,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 16,
+      "weekly_hours_available": 5,
+      "avoid_pairs": [
+        [
+          "TBD601",
+          "MA201"
+        ]
+      ],
+      "preferences": [
+        "project_based",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1020",
+    "name": "Diya Das",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 5,
+    "cgpa": 8.77,
+    "backlogs": 0,
+    "archetype_tag": "SDE_Aspirant",
+    "edge_case_tag": "heavy_constraints_goal_switch",
+    "completed_courses": [
+      {
+        "course_code": "MA631",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA717",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD101",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA624",
+        "grade": "A+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Software Engineering (SDE) Role",
+      "timeline_semesters": 4,
+      "previous_goal": "Higher Studies (MS)",
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.68,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_SWE",
+        "score": 0.5,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.86,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.73,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 16,
+      "weekly_hours_available": 5,
+      "avoid_pairs": [
+        [
+          "TBD302",
+          "MA621"
+        ]
+      ],
+      "preferences": [
+        "hands_on_coding",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1021",
+    "name": "Karthik Nair",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 7,
+    "cgpa": 8.48,
+    "backlogs": 0,
+    "archetype_tag": "Quant_Data_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "TBD102",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA605",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA709",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA608",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA615",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD303",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD201",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Quantitative Analyst / Data Scientist",
+      "timeline_semesters": 2,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "score": 0.67,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.59,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.8,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "score": 0.61,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 7,
+      "avoid_pairs": [],
+      "preferences": [
+        "case_studies",
+        "problem_sets"
+      ]
+    }
+  },
+  {
+    "student_id": "S1022",
+    "name": "Vikram Iyer",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 3,
+    "cgpa": 8.92,
+    "backlogs": 0,
+    "archetype_tag": "Higher_Studies_Research",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA635",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA632",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD401",
+        "grade": "C",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "MS / PhD in Computer Science or Applied Math",
+      "timeline_semesters": 6,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DL",
+        "score": 0.54,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "score": 0.52,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.72,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.76,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 10,
+      "avoid_pairs": [
+        [
+          "TBD404",
+          "MA608"
+        ]
+      ],
+      "preferences": [
+        "research_papers",
+        "lecture_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1023",
+    "name": "Rohan Sharma",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 4,
+    "cgpa": 9.46,
+    "backlogs": 0,
+    "archetype_tag": "UPSC_Civil_Services",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA514",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA634",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA629",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "EE201",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "UPSC Civil Services (Mathematics / Economics Optional)",
+      "timeline_semesters": 5,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "score": 0.6,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "score": 0.54,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.78,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.84,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 13,
+      "avoid_pairs": [],
+      "preferences": [
+        "textbooks",
+        "structured_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1024",
+    "name": "Ananya Patel",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 7,
+    "cgpa": 6.94,
+    "backlogs": 0,
+    "archetype_tag": "Startup_Founder",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "TBD102",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA634",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD104",
+        "grade": "C+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Build and Launch a Tech Startup",
+      "timeline_semesters": 2,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_PROD_DES",
+        "score": 0.75,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "score": 0.65,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.86,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.84,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 13,
+      "avoid_pairs": [],
+      "preferences": [
+        "project_based",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1025",
+    "name": "Siddharth Gupta",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 3,
+    "cgpa": 8.02,
+    "backlogs": 0,
+    "archetype_tag": "SDE_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "TBD650",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA718",
+        "grade": "C",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Software Engineering (SDE) Role",
+      "timeline_semesters": 6,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.56,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_SWE",
+        "score": 0.61,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.79,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.63,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 10,
+      "avoid_pairs": [
+        [
+          "MA301",
+          "TBD104"
+        ]
+      ],
+      "preferences": [
+        "hands_on_coding",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1026",
+    "name": "Karthik Rao",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 4,
+    "cgpa": 6.97,
+    "backlogs": 0,
+    "archetype_tag": "Quant_Data_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA615",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA635",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA629",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Quantitative Analyst / Data Scientist",
+      "timeline_semesters": 5,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "score": 0.6,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.69,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.86,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "score": 0.56,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 13,
+      "avoid_pairs": [],
+      "preferences": [
+        "case_studies",
+        "problem_sets"
+      ]
+    }
+  },
+  {
+    "student_id": "S1027",
+    "name": "Meera Sharma",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 5,
+    "cgpa": 8.83,
+    "backlogs": 0,
+    "archetype_tag": "Higher_Studies_Research",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "TBD402",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA639",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD602",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA631",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA104",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "MS / PhD in Computer Science or Applied Math",
+      "timeline_semesters": 4,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DL",
+        "score": 0.68,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "score": 0.71,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.85,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.87,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 7,
+      "avoid_pairs": [],
+      "preferences": [
+        "research_papers",
+        "lecture_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1028",
+    "name": "Diya Joshi",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 6,
+    "cgpa": 9.14,
+    "backlogs": 0,
+    "archetype_tag": "UPSC_Civil_Services",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA204",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD601",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA623",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "UPSC Civil Services (Mathematics / Economics Optional)",
+      "timeline_semesters": 3,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "score": 0.58,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "score": 0.69,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.68,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.8,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 8,
+      "avoid_pairs": [],
+      "preferences": [
+        "textbooks",
+        "structured_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1029",
+    "name": "Meera Sharma",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 8,
+    "cgpa": 9.5,
+    "backlogs": 0,
+    "archetype_tag": "Startup_Founder",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "TBD402",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA426",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA411",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA104",
+        "grade": "C+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Build and Launch a Tech Startup",
+      "timeline_semesters": 1,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_PROD_DES",
+        "score": 0.54,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "score": 0.53,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.77,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.74,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 8,
+      "avoid_pairs": [
+        [
+          "TBD501",
+          "MA622"
+        ]
+      ],
+      "preferences": [
+        "project_based",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1030",
+    "name": "Rohan Iyer",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 4,
+    "cgpa": 9.31,
+    "backlogs": 0,
+    "archetype_tag": "SDE_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA623",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA625",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD302",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA514",
+        "grade": "A",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Software Engineering (SDE) Role",
+      "timeline_semesters": 5,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.53,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_SWE",
+        "score": 0.69,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.83,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.75,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 13,
+      "avoid_pairs": [
+        [
+          "MA411",
+          "MA617"
+        ]
+      ],
+      "preferences": [
+        "hands_on_coding",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1031",
+    "name": "Arjun Verma",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 3,
+    "cgpa": 6.83,
+    "backlogs": 0,
+    "archetype_tag": "Quant_Data_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA639",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA515",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA631",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Quantitative Analyst / Data Scientist",
+      "timeline_semesters": 6,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "score": 0.68,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.61,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.79,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "score": 0.87,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 11,
+      "avoid_pairs": [
+        [
+          "MA637",
+          "MA635"
+        ]
+      ],
+      "preferences": [
+        "case_studies",
+        "problem_sets"
+      ]
+    }
+  },
+  {
+    "student_id": "S1032",
+    "name": "Sneha Reddy",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 3,
+    "cgpa": 9.18,
+    "backlogs": 0,
+    "archetype_tag": "Higher_Studies_Research",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA635",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA623",
+        "grade": "A+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "MS / PhD in Computer Science or Applied Math",
+      "timeline_semesters": 6,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DL",
+        "score": 0.62,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "score": 0.58,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.71,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.67,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 10,
+      "avoid_pairs": [
+        [
+          "TBD650",
+          "MA102"
+        ]
+      ],
+      "preferences": [
+        "research_papers",
+        "lecture_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1033",
+    "name": "Diya Reddy",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 7,
+    "cgpa": 8.12,
+    "backlogs": 0,
+    "archetype_tag": "UPSC_Civil_Services",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA636",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA639",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA633",
+        "grade": "B+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "UPSC Civil Services (Mathematics / Economics Optional)",
+      "timeline_semesters": 2,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "score": 0.56,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "score": 0.67,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.65,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.74,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 12,
+      "avoid_pairs": [],
+      "preferences": [
+        "textbooks",
+        "structured_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1034",
+    "name": "Karthik Rao",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 7,
+    "cgpa": 7.75,
+    "backlogs": 0,
+    "archetype_tag": "Startup_Founder",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "TBD602",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA608",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD501",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD403",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD102",
+        "grade": "C",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Build and Launch a Tech Startup",
+      "timeline_semesters": 2,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_PROD_DES",
+        "score": 0.63,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "score": 0.69,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.61,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.62,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 11,
+      "avoid_pairs": [],
+      "preferences": [
+        "project_based",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1035",
+    "name": "Diya Reddy",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 6,
+    "cgpa": 7.77,
+    "backlogs": 0,
+    "archetype_tag": "SDE_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA102",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD103",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD650",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA411",
+        "grade": "C",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Software Engineering (SDE) Role",
+      "timeline_semesters": 3,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.74,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_SWE",
+        "score": 0.66,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.8,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.58,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 14,
+      "avoid_pairs": [
+        [
+          "TBD701",
+          "MA636"
+        ]
+      ],
+      "preferences": [
+        "hands_on_coding",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1036",
+    "name": "Sneha Patel",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 3,
+    "cgpa": 9.34,
+    "backlogs": 0,
+    "archetype_tag": "Quant_Data_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "TBD101",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA426",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA626",
+        "grade": "C+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Quantitative Analyst / Data Scientist",
+      "timeline_semesters": 6,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "score": 0.66,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.51,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.6,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "score": 0.74,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 13,
+      "avoid_pairs": [
+        [
+          "TBD405",
+          "TBD102"
+        ]
+      ],
+      "preferences": [
+        "case_studies",
+        "problem_sets"
+      ]
+    }
+  },
+  {
+    "student_id": "S1037",
+    "name": "Kavya Das",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 8,
+    "cgpa": 8.89,
+    "backlogs": 0,
+    "archetype_tag": "Higher_Studies_Research",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA633",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA632",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA605",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA630",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA608",
+        "grade": "C",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "MS / PhD in Computer Science or Applied Math",
+      "timeline_semesters": 1,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DL",
+        "score": 0.52,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "score": 0.69,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.76,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.64,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 8,
+      "avoid_pairs": [
+        [
+          "TBD404",
+          "TBD203"
+        ]
+      ],
+      "preferences": [
+        "research_papers",
+        "lecture_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1038",
+    "name": "Rohan Sharma",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 5,
+    "cgpa": 8.66,
+    "backlogs": 0,
+    "archetype_tag": "UPSC_Civil_Services",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "TBD801",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA201",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD403",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD701",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA634",
+        "grade": "C",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "UPSC Civil Services (Mathematics / Economics Optional)",
+      "timeline_semesters": 4,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "score": 0.65,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "score": 0.7,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.62,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.59,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 8,
+      "avoid_pairs": [
+        [
+          "AI100",
+          "TBD602"
+        ]
+      ],
+      "preferences": [
+        "textbooks",
+        "structured_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1039",
+    "name": "Aarav Patel",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 5,
+    "cgpa": 7.99,
+    "backlogs": 0,
+    "archetype_tag": "Startup_Founder",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA605",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA626",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD602",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA709",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA703",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Build and Launch a Tech Startup",
+      "timeline_semesters": 4,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_PROD_DES",
+        "score": 0.68,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "score": 0.65,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.56,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.63,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 7,
+      "avoid_pairs": [],
+      "preferences": [
+        "project_based",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1040",
+    "name": "Arjun Iyer",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 8,
+    "cgpa": 8.86,
+    "backlogs": 0,
+    "archetype_tag": "SDE_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA636",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA718",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA632",
+        "grade": "C+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Software Engineering (SDE) Role",
+      "timeline_semesters": 1,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.61,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_SWE",
+        "score": 0.7,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.87,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.71,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 8,
+      "avoid_pairs": [],
+      "preferences": [
+        "hands_on_coding",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1041",
+    "name": "Rohan Verma",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 5,
+    "cgpa": 7.58,
+    "backlogs": 0,
+    "archetype_tag": "Quant_Data_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA201",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA634",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA302",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA610",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD501",
+        "grade": "A+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Quantitative Analyst / Data Scientist",
+      "timeline_semesters": 4,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "score": 0.66,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.64,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.69,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "score": 0.61,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 14,
+      "avoid_pairs": [],
+      "preferences": [
+        "case_studies",
+        "problem_sets"
+      ]
+    }
+  },
+  {
+    "student_id": "S1042",
+    "name": "Aarav Reddy",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 6,
+    "cgpa": 9.3,
+    "backlogs": 0,
+    "archetype_tag": "Higher_Studies_Research",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA639",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD102",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA104",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD404",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD201",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "MS / PhD in Computer Science or Applied Math",
+      "timeline_semesters": 3,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DL",
+        "score": 0.52,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "score": 0.75,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.85,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.7,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 11,
+      "avoid_pairs": [
+        [
+          "AI100",
+          "MA703"
+        ]
+      ],
+      "preferences": [
+        "research_papers",
+        "lecture_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1043",
+    "name": "Siddharth Rao",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 5,
+    "cgpa": 9.05,
+    "backlogs": 0,
+    "archetype_tag": "UPSC_Civil_Services",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "TBD405",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA634",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD105",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA624",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "EE201",
+        "grade": "A+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "UPSC Civil Services (Mathematics / Economics Optional)",
+      "timeline_semesters": 4,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "score": 0.57,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "score": 0.7,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.69,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.86,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 11,
+      "avoid_pairs": [],
+      "preferences": [
+        "textbooks",
+        "structured_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1044",
+    "name": "Neha Iyer",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 7,
+    "cgpa": 9.14,
+    "backlogs": 0,
+    "archetype_tag": "Startup_Founder",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA637",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA617",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA615",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA623",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA634",
+        "grade": "C+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Build and Launch a Tech Startup",
+      "timeline_semesters": 2,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_PROD_DES",
+        "score": 0.6,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "score": 0.71,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.69,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.65,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 13,
+      "avoid_pairs": [],
+      "preferences": [
+        "project_based",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1045",
+    "name": "Arjun Joshi",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 3,
+    "cgpa": 9.41,
+    "backlogs": 0,
+    "archetype_tag": "SDE_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA709",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA615",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Software Engineering (SDE) Role",
+      "timeline_semesters": 6,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.52,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_SWE",
+        "score": 0.73,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.56,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.6,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 8,
+      "avoid_pairs": [],
+      "preferences": [
+        "hands_on_coding",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1046",
+    "name": "Meera Iyer",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 5,
+    "cgpa": 8.55,
+    "backlogs": 0,
+    "archetype_tag": "Quant_Data_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA623",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA610",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA639",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA201",
+        "grade": "C",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Quantitative Analyst / Data Scientist",
+      "timeline_semesters": 4,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "score": 0.67,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.57,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.63,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "score": 0.58,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 8,
+      "avoid_pairs": [],
+      "preferences": [
+        "case_studies",
+        "problem_sets"
+      ]
+    }
+  },
+  {
+    "student_id": "S1047",
+    "name": "Meera Patel",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 7,
+    "cgpa": 9.24,
+    "backlogs": 0,
+    "archetype_tag": "Higher_Studies_Research",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA614",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA205",
+        "grade": "B+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "MS / PhD in Computer Science or Applied Math",
+      "timeline_semesters": 2,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DL",
+        "score": 0.59,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "score": 0.54,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.73,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.74,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 9,
+      "avoid_pairs": [],
+      "preferences": [
+        "research_papers",
+        "lecture_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1048",
+    "name": "Diya Das",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 6,
+    "cgpa": 8.14,
+    "backlogs": 0,
+    "archetype_tag": "UPSC_Civil_Services",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "TBD105",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD403",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA635",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD501",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA717",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD103",
+        "grade": "C+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "UPSC Civil Services (Mathematics / Economics Optional)",
+      "timeline_semesters": 3,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "score": 0.54,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "score": 0.61,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.66,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.74,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 11,
+      "avoid_pairs": [],
+      "preferences": [
+        "textbooks",
+        "structured_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1049",
+    "name": "Meera Iyer",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 3,
+    "cgpa": 9.1,
+    "backlogs": 0,
+    "archetype_tag": "Startup_Founder",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "TBD404",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA623",
+        "grade": "B+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Build and Launch a Tech Startup",
+      "timeline_semesters": 6,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_PROD_DES",
+        "score": 0.64,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "score": 0.75,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.65,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.87,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 7,
+      "avoid_pairs": [],
+      "preferences": [
+        "project_based",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1050",
+    "name": "Kavya Joshi",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 8,
+    "cgpa": 9.26,
+    "backlogs": 0,
+    "archetype_tag": "SDE_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA703",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD701",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD403",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA620",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD101",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA610",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA303",
+        "grade": "A",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Software Engineering (SDE) Role",
+      "timeline_semesters": 1,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.66,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_SWE",
+        "score": 0.73,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.76,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.65,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 12,
+      "avoid_pairs": [],
+      "preferences": [
+        "hands_on_coding",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1051",
+    "name": "Neha Patel",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 3,
+    "cgpa": 7.68,
+    "backlogs": 0,
+    "archetype_tag": "Quant_Data_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "TBD203",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD302",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD103",
+        "grade": "C+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Quantitative Analyst / Data Scientist",
+      "timeline_semesters": 6,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "score": 0.63,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.57,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.6,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "score": 0.85,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 12,
+      "avoid_pairs": [],
+      "preferences": [
+        "case_studies",
+        "problem_sets"
+      ]
+    }
+  },
+  {
+    "student_id": "S1052",
+    "name": "Diya Gupta",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 4,
+    "cgpa": 8.84,
+    "backlogs": 0,
+    "archetype_tag": "Higher_Studies_Research",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA625",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA621",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "MS / PhD in Computer Science or Applied Math",
+      "timeline_semesters": 5,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DL",
+        "score": 0.5,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "score": 0.63,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.7,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.77,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 13,
+      "avoid_pairs": [],
+      "preferences": [
+        "research_papers",
+        "lecture_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1053",
+    "name": "Arjun Verma",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 2,
+    "current_semester": 4,
+    "cgpa": 8.07,
+    "backlogs": 0,
+    "archetype_tag": "UPSC_Civil_Services",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA614",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD402",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA426",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA635",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "UPSC Civil Services (Mathematics / Economics Optional)",
+      "timeline_semesters": 5,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "score": 0.53,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "score": 0.51,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.56,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.88,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 3,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 14,
+      "avoid_pairs": [
+        [
+          "TBD404",
+          "TBD104"
+        ]
+      ],
+      "preferences": [
+        "textbooks",
+        "structured_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1054",
+    "name": "Sneha Joshi",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 7,
+    "cgpa": 8.39,
+    "backlogs": 0,
+    "archetype_tag": "Startup_Founder",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "AI100",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA629",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA303",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA639",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA608",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD303",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA636",
+        "grade": "B",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Build and Launch a Tech Startup",
+      "timeline_semesters": 2,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_PROD_DES",
+        "score": 0.74,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "score": 0.71,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.58,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.78,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 24,
+      "weekly_hours_available": 12,
+      "avoid_pairs": [],
+      "preferences": [
+        "project_based",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1055",
+    "name": "Aarav Kulkarni",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 6,
+    "cgpa": 9.41,
+    "backlogs": 0,
+    "archetype_tag": "SDE_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA302",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD401",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA103",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA204",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA615",
+        "grade": "A+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Software Engineering (SDE) Role",
+      "timeline_semesters": 3,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.71,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_SWE",
+        "score": 0.64,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.74,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.82,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 9,
+      "avoid_pairs": [
+        [
+          "TBD105",
+          "MA101"
+        ]
+      ],
+      "preferences": [
+        "hands_on_coding",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1056",
+    "name": "Rohan Menon",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 6,
+    "cgpa": 7.1,
+    "backlogs": 0,
+    "archetype_tag": "Quant_Data_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "TBD103",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA102",
+        "grade": "A",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Quantitative Analyst / Data Scientist",
+      "timeline_semesters": 3,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "score": 0.65,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.5,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.64,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "score": 0.59,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 8,
+      "avoid_pairs": [],
+      "preferences": [
+        "case_studies",
+        "problem_sets"
+      ]
+    }
+  },
+  {
+    "student_id": "S1057",
+    "name": "Meera Gupta",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 6,
+    "cgpa": 8.02,
+    "backlogs": 0,
+    "archetype_tag": "Higher_Studies_Research",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA411",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA718",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA605",
+        "grade": "A+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "MS / PhD in Computer Science or Applied Math",
+      "timeline_semesters": 3,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DL",
+        "score": 0.52,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "score": 0.62,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.68,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.78,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 22,
+      "weekly_hours_available": 8,
+      "avoid_pairs": [],
+      "preferences": [
+        "research_papers",
+        "lecture_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1058",
+    "name": "Diya Verma",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 8,
+    "cgpa": 6.98,
+    "backlogs": 0,
+    "archetype_tag": "UPSC_Civil_Services",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA614",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA623",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD801",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA634",
+        "grade": "A+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "UPSC Civil Services (Mathematics / Economics Optional)",
+      "timeline_semesters": 1,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "score": 0.7,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "score": 0.53,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "score": 0.77,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "score": 0.84,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 13,
+      "avoid_pairs": [],
+      "preferences": [
+        "textbooks",
+        "structured_notes"
+      ]
+    }
+  },
+  {
+    "student_id": "S1059",
+    "name": "Meera Reddy",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 3,
+    "current_semester": 5,
+    "cgpa": 9.03,
+    "backlogs": 0,
+    "archetype_tag": "Startup_Founder",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA629",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA303",
+        "grade": "A",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA610",
+        "grade": "C",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA630",
+        "grade": "B",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD501",
+        "grade": "A+",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Build and Launch a Tech Startup",
+      "timeline_semesters": 4,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_PROD_DES",
+        "score": 0.52,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "score": 0.52,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.69,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_ML",
+        "score": 0.8,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 2,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 7,
+      "avoid_pairs": [],
+      "preferences": [
+        "project_based",
+        "short_videos"
+      ]
+    }
+  },
+  {
+    "student_id": "S1060",
+    "name": "Kavya Menon",
+    "programme": "B.Tech Mathematics and Computing",
+    "year": 4,
+    "current_semester": 7,
+    "cgpa": 8.61,
+    "backlogs": 0,
+    "archetype_tag": "SDE_Aspirant",
+    "edge_case_tag": "standard",
+    "completed_courses": [
+      {
+        "course_code": "MA620",
+        "grade": "B+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA630",
+        "grade": "A+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA204",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "TBD701",
+        "grade": "C+",
+        "source": "transcript"
+      },
+      {
+        "course_code": "MA608",
+        "grade": "A",
+        "source": "transcript"
+      }
+    ],
+    "goal": {
+      "target_role": "Software Engineering (SDE) Role",
+      "timeline_semesters": 2,
+      "previous_goal": null,
+      "source": "onboarding_form"
+    },
+    "skill_evidence": [
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.54,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_SWE",
+        "score": 0.62,
+        "evidence_type": "self_declared",
+        "reliability_weight": 0.25,
+        "timestamp": "2026-08-01T09:00:00Z"
+      },
+      {
+        "skill_id": "SK_PROG",
+        "score": 0.83,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      },
+      {
+        "skill_id": "SK_DSA",
+        "score": 0.67,
+        "evidence_type": "diagnostic_quiz",
+        "reliability_weight": 0.85,
+        "timestamp": "2026-08-05T14:30:00Z"
+      }
+    ],
+    "constraints": {
+      "remaining_open_electives": 1,
+      "credit_headroom_next_sem": 20,
+      "weekly_hours_available": 11,
+      "avoid_pairs": [],
+      "preferences": [
+        "hands_on_coding",
+        "short_videos"
+      ]
+    }
+  }
+]

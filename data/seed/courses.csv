@@ -1,0 +1,68 @@
+course_code,title,department,credits,semester_offered,course_type,mode,prerequisites,min_cgpa,source_url
+MA101,Calculus,Mathematics and Computing,4.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA102,"Linear Algebra, Integral Transforms and Special Functions",Mathematics and Computing,4.0,Both,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA103,Linear Algebra and Ordinary Differential Equations,Mathematics and Computing,4.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA104,Discrete Mathematics,Mathematics and Computing,4.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA201,Probability and Statistics,Mathematics and Computing,4.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA411,Real Analysis,Mathematics and Computing,4.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA204,Introduction to Numerical Analysis,Mathematics and Computing,4.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA205,Computational Lab,Mathematics and Computing,2.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA426,Theory of Computation,Mathematics and Computing,4.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA514,Analysis & Design of Algorithms,Mathematics and Computing,4.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA301,Computational Algebra,Mathematics and Computing,4.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA302,Optimization Techniques,Mathematics and Computing,4.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA303,Computational Lab II,Mathematics and Computing,2.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA515,Foundations of Data Science,Mathematics and Computing,4.0,Both,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD101,Introduction to Computer Programming & Data Structure,Mathematics and Computing,4.5,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD102,Tinkering Lab (includes 3D printing),Mathematics and Computing,2.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD103,HSS I,Mathematics and Computing,3.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD104,NSO/NSS/NCC (Semester I),Mathematics and Computing,1.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD105,Life Skills-I,Mathematics and Computing,1.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+AI100,Introduction to Data Science & AI,Mathematics and Computing,4.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD201,HSS II,Mathematics and Computing,3.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD202,NSO/NSS/NCC (Semester II),Mathematics and Computing,1.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD203,Life Skills-II,Mathematics and Computing,1.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD301,Data Structure,Mathematics and Computing,5.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+EE201,Signals and Systems,Mathematics and Computing,4.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD302,HSS III,Mathematics and Computing,3.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD303,NSO/NSS/NCC (Semester III),Mathematics and Computing,1.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD401,Mathematical Principles of Data Science,Mathematics and Computing,3.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD402,Computational Lab III,Mathematics and Computing,2.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD403,Database,Mathematics and Computing,5.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD404,HSS IV,Mathematics and Computing,3.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD405,NSO/NSS/NCC (Semester IV),Mathematics and Computing,1.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD501,ML / AI,Mathematics and Computing,4.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD601,Deep Learning,Mathematics and Computing,4.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD602,Minor Project (Capstone),Mathematics and Computing,4.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD650,Summer Internship,Mathematics and Computing,6.0,Both,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD701,Major Project I,Mathematics and Computing,5.0,Odd,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+TBD801,Major Project II with Dissertation,Mathematics and Computing,6.0,Even,Core,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA605,Introduction to Nonlinear Dynamics,Mathematics and Computing,3.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA608,Operator Theory,Mathematics and Computing,4.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA610,Measure Theory,Mathematics and Computing,4.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA614,Applied Linear Algebra and Matrix Analysis,Mathematics and Computing,5.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA615,Elementary Number Theory,Mathematics and Computing,3.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA616,Elements of Data Science,Mathematics and Computing,4.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA617,Graph Theory,Mathematics and Computing,4.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA620,Discrete Mathematics,Mathematics and Computing,4.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA621,Introduction to Calculus of Variations,Mathematics and Computing,3.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA622,Combinatorics,Mathematics and Computing,3.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA623,Introduction to Knot Theory,Mathematics and Computing,3.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA624,Basics in Coding Theory and Cryptography,Mathematics and Computing,3.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA625,Calculus of Variations and Integral Equations,Mathematics and Computing,3.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA626,Problem Solving Methods in Mathematics,Mathematics and Computing,3.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA628,Financial Derivatives Pricing,Mathematics and Computing,4.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA629,Fuzzy Logic and Applications,Mathematics and Computing,3.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA630,Introduction to Applied Statistical Methods,Mathematics and Computing,4.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA631,Fundamentals of Big Data,Mathematics and Computing,4.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA632,Analysis on Manifolds,Mathematics and Computing,4.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA633,Evolutionary PDEs,Mathematics and Computing,4.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA634,Financial Risk Management,Mathematics and Computing,4.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA635,Curves and Surfaces,Mathematics and Computing,4.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA636,Parameterized Algorithms,Mathematics and Computing,4.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA637,Machine Learning for Scientific Computing,Mathematics and Computing,3.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA639,Introduction to Lie Algebras,Mathematics and Computing,3.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA703,Computational Partial Differential Equations,Mathematics and Computing,5.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA709,Algebraic Number Theory,Mathematics and Computing,3.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA717,Advanced Partial Differential Equations,Mathematics and Computing,3.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/
+MA718,Evolutionary Game Theory,Mathematics and Computing,3.0,Both,Elective,Offline,,0.0,https://www.iitrpr.ac.in/maths/

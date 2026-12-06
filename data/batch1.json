@@ -1,0 +1,3729 @@
+[
+  {
+    "course_code": "MA101",
+    "title": "Calculus",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Limits, continuity and differentiability",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Mean value theorems and Taylor series",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Sequences and infinite series",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Integration and its applications",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Multivariable calculus and partial derivatives",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Maxima, minima and Lagrange multipliers",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.7
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA102",
+    "title": "Linear Algebra, Integral Transforms and Special Functions",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Vector spaces and linear transformations",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Eigenvalues, eigenvectors and diagonalisation",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Inner product spaces and orthogonality",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Fourier series and Fourier transform",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Laplace transform and applications",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Special functions: Gamma, Beta, Bessel, Legendre",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.75
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA103",
+    "title": "Linear Algebra and Ordinary Differential Equations",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Systems of linear equations and matrices",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Vector spaces and linear maps",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Eigenvalues and diagonalisation",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "First-order ordinary differential equations",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Higher-order linear ODEs",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Systems of ODEs and series solutions",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.75
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.7
+      }
+    ]
+  },
+  {
+    "course_code": "MA104",
+    "title": "Discrete Mathematics",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Logic and proof techniques",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Sets, relations and functions",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Counting, permutations and recurrences",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Graph theory fundamentals",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Algebraic structures and lattices",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.75
+      }
+    ]
+  },
+  {
+    "course_code": "MA201",
+    "title": "Probability and Statistics",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "title": "Probability axioms and conditional probability",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "title": "Random variables and distributions",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "title": "Expectation, moments and limit theorems",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "title": "Joint distributions and correlation",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Sampling and point estimation",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Hypothesis testing and confidence intervals",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.75
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      }
+    ]
+  },
+  {
+    "course_code": "MA411",
+    "title": "Real Analysis",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Real number system and completeness",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Sequences and series of real numbers",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Continuity and uniform continuity",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Differentiation and Riemann integration",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Sequences and series of functions",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.85
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      }
+    ]
+  },
+  {
+    "course_code": "MA204",
+    "title": "Introduction to Numerical Analysis",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Floating-point arithmetic and error analysis",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Root-finding methods",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Interpolation and approximation",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Numerical differentiation and integration",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Direct and iterative linear solvers",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Numerical solution of ODEs",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.8
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      }
+    ]
+  },
+  {
+    "course_code": "MA205",
+    "title": "Computational Lab",
+    "department": "Mathematics and Computing",
+    "credits": 2,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_PROG",
+        "title": "Programming for computational mathematics",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Implementing root-finding and interpolation",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Matrix computations and linear systems",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Numerical integration and ODE solvers",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      }
+    ]
+  },
+  {
+    "course_code": "MA426",
+    "title": "Theory of Computation",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_TOC_COMP",
+        "title": "Finite automata and regular languages",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_TOC_COMP",
+        "title": "Context-free grammars and pushdown automata",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_TOC_COMP",
+        "title": "Turing machines and computability",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_TOC_COMP",
+        "title": "Decidability and the halting problem",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_TOC_COMP",
+        "title": "Complexity classes P, NP and NP-completeness",
+        "estimated_hours": 10
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_TOC_COMP",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  },
+  {
+    "course_code": "MA514",
+    "title": "Analysis & Design of Algorithms",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DSA",
+        "title": "Asymptotic analysis and recurrences",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DSA",
+        "title": "Divide and conquer",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DSA",
+        "title": "Greedy algorithms",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DSA",
+        "title": "Dynamic programming",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DSA",
+        "title": "Graph algorithms",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_TOC_COMP",
+        "title": "NP-completeness and approximation",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DSA",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.8
+      },
+      {
+        "skill_id": "SK_TOC_COMP",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_DSA",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      }
+    ]
+  },
+  {
+    "course_code": "MA301",
+    "title": "Computational Algebra",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Groups, rings and fields",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Polynomial rings and Groebner bases",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "title": "Finite fields and their arithmetic",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "title": "Integer factorisation and primality testing",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Computations with matrices over rings",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA302",
+    "title": "Optimization Techniques",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Linear programming and the simplex method",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Duality and sensitivity analysis",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Transportation and assignment problems",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Unconstrained nonlinear optimisation",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Constrained optimisation and KKT conditions",
+        "estimated_hours": 10
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.8
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA303",
+    "title": "Computational Lab II",
+    "department": "Mathematics and Computing",
+    "credits": 2,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_PROG",
+        "title": "Programming for optimisation problems",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Implementing linear programming algorithms",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Implementing gradient-based methods",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_PROG",
+        "title": "Solving and validating computational problems",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      }
+    ]
+  },
+  {
+    "course_code": "MA515",
+    "title": "Foundations of Data Science",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Data exploration and visualisation",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Probability and statistical inference for data",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Linear algebra for data: PCA and SVD",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_ML",
+        "title": "Regression and classification basics",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_ML",
+        "title": "Clustering and unsupervised learning",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_PROG",
+        "title": "Data science programming and tooling",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_STATS_INF",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_ML",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      }
+    ]
+  },
+  {
+    "course_code": "TBD101",
+    "title": "Introduction to Computer Programming & Data Structure",
+    "department": "Mathematics and Computing",
+    "credits": 4.5,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_PROG",
+        "title": "Programming fundamentals and problem solving",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_PROG",
+        "title": "Control flow, functions and recursion",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_PROG",
+        "title": "Arrays, strings and pointers",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DSA",
+        "title": "Linked lists, stacks and queues",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DSA",
+        "title": "Trees, searching and sorting",
+        "estimated_hours": 10
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.7
+      },
+      {
+        "skill_id": "SK_DSA",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "TBD102",
+    "title": "Tinkering Lab (includes 3D printing)",
+    "department": "Mathematics and Computing",
+    "credits": 2,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_PROD_DES",
+        "title": "Tinkering and hands-on prototyping",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_PROD_DES",
+        "title": "CAD modelling for 3D printing",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_PROD_DES",
+        "title": "3D printing workflow and materials",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_PROD_DES",
+        "title": "Build, test and iterate a mini project",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "title": "Documenting and presenting a prototype",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_PROD_DES",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "TBD103",
+    "title": "HSS I",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "title": "Interactional and communication skills",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "title": "Normative enquiry and ethics",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "title": "Behavioural resilience and self-development",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "title": "Culture, society and Indian knowledge systems",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "TBD104",
+    "title": "NSO/NSS/NCC (Semester I)",
+    "department": "Mathematics and Computing",
+    "credits": 1,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [],
+    "course_skills": []
+  },
+  {
+    "course_code": "TBD105",
+    "title": "Life Skills-I",
+    "department": "Mathematics and Computing",
+    "credits": 1,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "title": "Verbal, written and presentation skills",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "title": "Emotional intelligence and self-awareness",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "title": "Ethics, values and professional conduct",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "title": "Financial and digital literacy",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "AI100",
+    "title": "Introduction to Data Science & AI",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_PROG",
+        "title": "Python and data handling",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Data exploration and visualisation",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Statistics for data science",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ML",
+        "title": "Supervised learning",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_ML",
+        "title": "Unsupervised learning",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "title": "AI applications and responsible use",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_ML",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "TBD201",
+    "title": "HSS II",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "title": "Communication and interaction",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "title": "Normative enquiry and values",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "title": "Society, culture and performing arts",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "title": "Basic analytical reasoning",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "TBD202",
+    "title": "NSO/NSS/NCC (Semester II)",
+    "department": "Mathematics and Computing",
+    "credits": 1,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [],
+    "course_skills": []
+  },
+  {
+    "course_code": "TBD203",
+    "title": "Life Skills-II",
+    "department": "Mathematics and Computing",
+    "credits": 1,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "title": "Public speaking and presentation",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "title": "Legal literacy and professional conduct",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "title": "Financial literacy",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "title": "Well-being and self-development",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "TBD301",
+    "title": "Data Structure",
+    "department": "Mathematics and Computing",
+    "credits": 5,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DSA",
+        "title": "Arrays, linked lists, stacks and queues",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DSA",
+        "title": "Trees and binary search trees",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DSA",
+        "title": "Heaps and priority queues",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DSA",
+        "title": "Hashing",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DSA",
+        "title": "Graph representations and traversals",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_PROG",
+        "title": "Implementing data structures, sorting and searching",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DSA",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.75
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  },
+  {
+    "course_code": "EE201",
+    "title": "Signals and Systems",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Continuous and discrete-time signals and systems",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "LTI systems and convolution",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Fourier series and Fourier transform",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Laplace and Z-transforms",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Sampling and discrete Fourier transform",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  },
+  {
+    "course_code": "TBD302",
+    "title": "HSS III",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "title": "Business and markets",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "title": "Entrepreneurial thinking",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "title": "Society and culture",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "title": "Leadership and advanced analytical enquiry",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "TBD303",
+    "title": "NSO/NSS/NCC (Semester III)",
+    "department": "Mathematics and Computing",
+    "credits": 1,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [],
+    "course_skills": []
+  },
+  {
+    "course_code": "TBD401",
+    "title": "Mathematical Principles of Data Science",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Linear algebra for data: SVD and PCA",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "title": "Probability and high-dimensional geometry",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Statistical estimation and inference",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Optimisation for learning",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ML",
+        "title": "Learning theory foundations",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_ML",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  },
+  {
+    "course_code": "TBD402",
+    "title": "Computational Lab III",
+    "department": "Mathematics and Computing",
+    "credits": 2,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_PROG",
+        "title": "Programming practice for data science",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Implementing statistical methods",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Matrix computations for data analysis",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_ML",
+        "title": "Implementing basic learning algorithms",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_ML",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      }
+    ]
+  },
+  {
+    "course_code": "TBD403",
+    "title": "Database",
+    "department": "Mathematics and Computing",
+    "credits": 5,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DB",
+        "title": "Relational model and relational algebra",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DB",
+        "title": "SQL queries and programming",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DB",
+        "title": "ER modelling and normalisation",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DB",
+        "title": "Indexing and query processing",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DB",
+        "title": "Transactions and concurrency control",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DB",
+        "title": "NoSQL and modern data stores",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DB",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.8
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      }
+    ]
+  },
+  {
+    "course_code": "TBD404",
+    "title": "HSS IV",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "title": "Economics and market behaviour",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "title": "Entrepreneurship and venture basics",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "title": "Culture, literature and society",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "title": "Leadership and professional ethics",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_ECON_POL",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_ENTR_FIN",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_HIST_SOC",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "TBD405",
+    "title": "NSO/NSS/NCC (Semester IV)",
+    "department": "Mathematics and Computing",
+    "credits": 1,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [],
+    "course_skills": []
+  },
+  {
+    "course_code": "TBD501",
+    "title": "ML / AI",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_ML",
+        "title": "Regression and classification",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_ML",
+        "title": "Model evaluation, overfitting and regularisation",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ML",
+        "title": "Tree-based and ensemble methods",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ML",
+        "title": "Unsupervised learning and dimensionality reduction",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ML",
+        "title": "Introduction to AI: search and decision making",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_PROG",
+        "title": "Machine learning lab practice",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_ML",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.8
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  },
+  {
+    "course_code": "TBD601",
+    "title": "Deep Learning",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DL",
+        "title": "Neural networks and backpropagation",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DL",
+        "title": "Optimisation and regularisation for deep networks",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DL",
+        "title": "Convolutional neural networks",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DL",
+        "title": "Sequence models and attention",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DL",
+        "title": "Generative models",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_PROG",
+        "title": "Deep learning lab practice",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DL",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.8
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_ML",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  },
+  {
+    "course_code": "TBD602",
+    "title": "Minor Project (Capstone)",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_RES_LIT",
+        "title": "Problem formulation and literature survey",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_SWE",
+        "title": "Design and implementation",
+        "estimated_hours": 12
+      },
+      {
+        "skill_id": "SK_SWE",
+        "title": "Testing and validation",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "title": "Report writing and presentation",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_SWE",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_RES_LIT",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      }
+    ]
+  },
+  {
+    "course_code": "TBD650",
+    "title": "Summer Internship",
+    "department": "Mathematics and Computing",
+    "credits": 6,
+    "semester_offered": "Both",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_SWE",
+        "title": "Onboarding and problem scoping",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_SWE",
+        "title": "Hands-on industrial or research work",
+        "estimated_hours": 12
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "title": "Professional practice and teamwork",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "title": "Internship report and viva",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_SWE",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_ETHICS_APT",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "TBD701",
+    "title": "Major Project I",
+    "department": "Mathematics and Computing",
+    "credits": 5,
+    "semester_offered": "Odd",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_RES_LIT",
+        "title": "Literature review and gap identification",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_RES_LIT",
+        "title": "Problem definition with objectives and constraints",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_SWE",
+        "title": "Methodology and system design",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_SWE",
+        "title": "Initial implementation",
+        "estimated_hours": 12
+      },
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "title": "Interim report and presentation",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_RES_LIT",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.7
+      },
+      {
+        "skill_id": "SK_SWE",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "TBD801",
+    "title": "Major Project II with Dissertation",
+    "department": "Mathematics and Computing",
+    "credits": 6,
+    "semester_offered": "Even",
+    "course_type": "Core",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_SWE",
+        "title": "Extended implementation and experiments",
+        "estimated_hours": 12
+      },
+      {
+        "skill_id": "SK_SIM_MODEL",
+        "title": "Validation and analysis of results",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_RES_LIT",
+        "title": "Positioning results against prior work",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "title": "Dissertation writing",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "title": "Final presentation and defence",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_SWE",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.7
+      },
+      {
+        "skill_id": "SK_SIM_MODEL",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_RES_LIT",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.7
+      },
+      {
+        "skill_id": "SK_RES_LIT",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA605",
+    "title": "Introduction to Nonlinear Dynamics",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "One-dimensional flows and bifurcations",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Phase plane analysis and stability",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Limit cycles and Hopf bifurcation",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_SIM_MODEL",
+        "title": "Chaos and strange attractors",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_SIM_MODEL",
+        "title": "Numerical simulation of nonlinear systems",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.7
+      },
+      {
+        "skill_id": "SK_SIM_MODEL",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  },
+  {
+    "course_code": "MA608",
+    "title": "Operator Theory",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Normed and Banach spaces",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Hilbert spaces and orthogonality",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Bounded linear operators and adjoints",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Compact operators",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Spectral theory of operators",
+        "estimated_hours": 10
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.75
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA610",
+    "title": "Measure Theory",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Sigma-algebras and measures",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Lebesgue measure",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Measurable functions",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Lebesgue integration",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Convergence theorems",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Product measures and Fubini's theorem",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.85
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.65
+      }
+    ]
+  },
+  {
+    "course_code": "MA614",
+    "title": "Applied Linear Algebra and Matrix Analysis",
+    "department": "Mathematics and Computing",
+    "credits": 5,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Matrix factorisations: LU and QR",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Singular value decomposition and least squares",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Eigenvalue problems and Jordan form",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Matrix norms and perturbation theory",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Positive definite and structured matrices",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Applications: PCA and iterative methods",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.85
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA615",
+    "title": "Elementary Number Theory",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "title": "Divisibility and the Euclidean algorithm",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "title": "Congruences and the Chinese remainder theorem",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "title": "Primes and arithmetic functions",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "title": "Quadratic residues and reciprocity",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Diophantine equations",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.75
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA616",
+    "title": "Elements of Data Science",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_PROG",
+        "title": "Data collection and cleaning",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Exploratory analysis and visualisation",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Statistical inference and sampling",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ML",
+        "title": "Regression models",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_ML",
+        "title": "Classification and clustering",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_PROG",
+        "title": "Data science lab practice",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_STATS_INF",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_ML",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      }
+    ]
+  },
+  {
+    "course_code": "MA617",
+    "title": "Graph Theory",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Graphs, paths, cycles and connectivity",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Trees and spanning trees",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Matchings and Hall's theorem",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Graph colouring",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Planar graphs",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Network flows",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.85
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  },
+  {
+    "course_code": "MA620",
+    "title": "Discrete Mathematics",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Logic and proof techniques",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Sets, relations and functions",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Counting and recurrence relations",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Generating functions",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Graphs and trees",
+        "estimated_hours": 10
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.75
+      }
+    ]
+  },
+  {
+    "course_code": "MA621",
+    "title": "Introduction to Calculus of Variations",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Functionals and first variation",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Euler-Lagrange equation",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Constrained variational problems",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Direct methods in the calculus of variations",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Applications in mechanics and geometry",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.7
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  },
+  {
+    "course_code": "MA622",
+    "title": "Combinatorics",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Enumeration and counting techniques",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Generating functions",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Inclusion-exclusion and recurrences",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Polya counting and Burnside's lemma",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Extremal and Ramsey theory",
+        "estimated_hours": 10
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.85
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  },
+  {
+    "course_code": "MA623",
+    "title": "Introduction to Knot Theory",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Knot diagrams and Reidemeister moves",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Knot invariants and colourability",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Braids and links",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Seifert matrices and the Alexander polynomial",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Jones and bracket polynomials",
+        "estimated_hours": 10
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.7
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA624",
+    "title": "Basics in Coding Theory and Cryptography",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Linear codes and generator matrices",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Error detection and correction bounds",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "title": "Finite fields for coding",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "title": "Cyclic codes and BCH codes",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "title": "Classical and symmetric ciphers",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "title": "Public-key cryptography and RSA",
+        "estimated_hours": 10
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.75
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA625",
+    "title": "Calculus of Variations and Integral Equations",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Euler-Lagrange equations and extremals",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Constrained variational problems",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Fredholm integral equations",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Volterra integral equations",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Hilbert-Schmidt theory and eigenfunction expansions",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Numerical solution of integral equations",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.7
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.7
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  },
+  {
+    "course_code": "MA626",
+    "title": "Problem Solving Methods in Mathematics",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Proof techniques and problem-solving heuristics",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Combinatorics and number theory problems",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Analysis and calculus problems",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Linear algebra problems",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "title": "Writing rigorous solutions",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_TECH_WRITE",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA628",
+    "title": "Financial Derivatives Pricing",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "title": "Options, futures and no-arbitrage pricing",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_FIN_MATH",
+        "title": "Binomial option pricing model",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "title": "Brownian motion and Ito calculus",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_FIN_MATH",
+        "title": "Black-Scholes model and Greeks",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Finite difference methods for option pricing",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_SIM_MODEL",
+        "title": "Monte Carlo simulation lab",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.8
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_SIM_MODEL",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA629",
+    "title": "Fuzzy Logic and Applications",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Fuzzy sets and operations",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Fuzzy relations and fuzzy logic",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Fuzzy arithmetic",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_ML",
+        "title": "Fuzzy inference systems",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_SIM_MODEL",
+        "title": "Fuzzy control applications",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_ML",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_SIM_MODEL",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA630",
+    "title": "Introduction to Applied Statistical Methods",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Descriptive statistics and sampling distributions",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Estimation and confidence intervals",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Hypothesis testing",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Regression analysis",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "ANOVA and design of experiments",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Non-parametric methods",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_STATS_INF",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.8
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  },
+  {
+    "course_code": "MA631",
+    "title": "Fundamentals of Big Data",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DB",
+        "title": "Big data concepts and architecture",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DB",
+        "title": "Distributed storage and HDFS",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_PROG",
+        "title": "MapReduce programming",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DB",
+        "title": "NoSQL and data processing frameworks",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DSA",
+        "title": "Stream and graph processing",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_ML",
+        "title": "Large-scale machine learning",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DB",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_ML",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      }
+    ]
+  },
+  {
+    "course_code": "MA632",
+    "title": "Analysis on Manifolds",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Differentiation in R^n and the inverse function theorem",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Submanifolds of R^n",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Tangent spaces and vector fields",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Differential forms",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Integration on manifolds and Stokes' theorem",
+        "estimated_hours": 10
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.85
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA633",
+    "title": "Evolutionary PDEs",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Heat equation and the maximum principle",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Wave equation and energy methods",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Semigroup theory",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Sobolev spaces and weak solutions",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Nonlinear evolution equations",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Well-posedness and long-time behaviour",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.85
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA634",
+    "title": "Financial Risk Management",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "title": "Types of financial risk",
+        "estimated_hours": 6
+      },
+      {
+        "skill_id": "SK_FIN_MATH",
+        "title": "Value at Risk and expected shortfall",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Volatility modelling",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_FIN_MATH",
+        "title": "Credit risk models",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "title": "Portfolio risk and hedging",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "title": "Backtesting and regulatory frameworks",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_FIN_MATH",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.75
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      },
+      {
+        "skill_id": "SK_STATS_INF",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  },
+  {
+    "course_code": "MA635",
+    "title": "Curves and Surfaces",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Parametrised curves and arc length",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Curvature, torsion and Frenet frames",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Surfaces and the first fundamental form",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Gauss map and second fundamental form",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Gaussian and mean curvature",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Geodesics",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.75
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  },
+  {
+    "course_code": "MA636",
+    "title": "Parameterized Algorithms",
+    "department": "Mathematics and Computing",
+    "credits": 4,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_TOC_COMP",
+        "title": "Fixed-parameter tractability",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DSA",
+        "title": "Kernelization",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DSA",
+        "title": "Bounded search trees",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DSA",
+        "title": "Treewidth and dynamic programming",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Colour coding and algebraic techniques",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_TOC_COMP",
+        "title": "Parameterized hardness and the W-hierarchy",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DSA",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.75
+      },
+      {
+        "skill_id": "SK_TOC_COMP",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.75
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_DSA",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_TOC_COMP",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA637",
+    "title": "Machine Learning for Scientific Computing",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_ML",
+        "title": "Machine learning and neural network basics",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Automatic differentiation and optimisation",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DL",
+        "title": "Physics-informed neural networks",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DL",
+        "title": "Neural operators and surrogate models",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Machine learning for differential equations",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Error analysis and numerical validation",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_ML",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_DL",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      },
+      {
+        "skill_id": "SK_ML",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.5
+      }
+    ]
+  },
+  {
+    "course_code": "MA639",
+    "title": "Introduction to Lie Algebras",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Lie algebras: definitions and examples",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Ideals, homomorphisms and solvability",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Nilpotent algebras: Engel's and Lie's theorems",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Semisimple algebras and the Killing form",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Representations of sl(2)",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "title": "Root systems",
+        "estimated_hours": 10
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.8
+      },
+      {
+        "skill_id": "SK_LINALG",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.65
+      }
+    ]
+  },
+  {
+    "course_code": "MA703",
+    "title": "Computational Partial Differential Equations",
+    "department": "Mathematics and Computing",
+    "credits": 5,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Classification and analysis of PDEs",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Finite differences for elliptic PDEs",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Finite differences for parabolic and hyperbolic PDEs",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Stability, consistency and convergence",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "title": "Finite element method basics",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_PROG",
+        "title": "Computational lab implementations",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.85
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_PROG",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_NUM_METHODS",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA709",
+    "title": "Algebraic Number Theory",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "title": "Number fields and rings of integers",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "title": "Dedekind domains and ideal factorisation",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "title": "Ideal class group and finiteness",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "title": "Units and Dirichlet's unit theorem",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "title": "Prime splitting and ramification",
+        "estimated_hours": 8
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.8
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_CRYPTO_NUM",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_DM_COMB",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.6
+      }
+    ]
+  },
+  {
+    "course_code": "MA717",
+    "title": "Advanced Partial Differential Equations",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "title": "Sobolev spaces",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Weak solutions of elliptic PDEs",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Regularity theory",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Variational methods for existence",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Nonlinear PDEs",
+        "estimated_hours": 10
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.85
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_REAL_ANALYSIS",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.65
+      }
+    ]
+  },
+  {
+    "course_code": "MA718",
+    "title": "Evolutionary Game Theory",
+    "department": "Mathematics and Computing",
+    "credits": 3,
+    "semester_offered": "Both",
+    "course_type": "Elective",
+    "mode": "Offline",
+    "prerequisites": "",
+    "min_cgpa": 0.0,
+    "modules": [
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Normal-form games and Nash equilibrium",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "title": "Evolutionarily stable strategies",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "title": "Replicator dynamics",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "title": "Stochastic evolutionary dynamics",
+        "estimated_hours": 10
+      },
+      {
+        "skill_id": "SK_SIM_MODEL",
+        "title": "Games on networks and structured populations",
+        "estimated_hours": 8
+      },
+      {
+        "skill_id": "SK_SIM_MODEL",
+        "title": "Applications in biology and economics",
+        "estimated_hours": 6
+      }
+    ],
+    "course_skills": [
+      {
+        "skill_id": "SK_OPTIMIZATION",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_DIFF_EQ",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.6
+      },
+      {
+        "skill_id": "SK_SIM_MODEL",
+        "relation_type": "TEACHES",
+        "proficiency_gained": 0.65
+      },
+      {
+        "skill_id": "SK_PROB_STOCH",
+        "relation_type": "REQUIRES",
+        "proficiency_gained": 0.55
+      }
+    ]
+  }
+]

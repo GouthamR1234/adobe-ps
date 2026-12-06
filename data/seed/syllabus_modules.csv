@@ -1,0 +1,334 @@
+module_id,course_code,skill_id,title,estimated_hours
+MOD_MA101_01,MA101,SK_REAL_ANALYSIS,"Limits, continuity and differentiability",8
+MOD_MA101_02,MA101,SK_REAL_ANALYSIS,Mean value theorems and Taylor series,8
+MOD_MA101_03,MA101,SK_REAL_ANALYSIS,Sequences and infinite series,10
+MOD_MA101_04,MA101,SK_REAL_ANALYSIS,Integration and its applications,8
+MOD_MA101_05,MA101,SK_REAL_ANALYSIS,Multivariable calculus and partial derivatives,10
+MOD_MA101_06,MA101,SK_OPTIMIZATION,"Maxima, minima and Lagrange multipliers",6
+MOD_MA102_01,MA102,SK_LINALG,Vector spaces and linear transformations,10
+MOD_MA102_02,MA102,SK_LINALG,"Eigenvalues, eigenvectors and diagonalisation",10
+MOD_MA102_03,MA102,SK_LINALG,Inner product spaces and orthogonality,8
+MOD_MA102_04,MA102,SK_DIFF_EQ,Fourier series and Fourier transform,8
+MOD_MA102_05,MA102,SK_DIFF_EQ,Laplace transform and applications,8
+MOD_MA102_06,MA102,SK_DIFF_EQ,"Special functions: Gamma, Beta, Bessel, Legendre",6
+MOD_MA103_01,MA103,SK_LINALG,Systems of linear equations and matrices,8
+MOD_MA103_02,MA103,SK_LINALG,Vector spaces and linear maps,10
+MOD_MA103_03,MA103,SK_LINALG,Eigenvalues and diagonalisation,8
+MOD_MA103_04,MA103,SK_DIFF_EQ,First-order ordinary differential equations,8
+MOD_MA103_05,MA103,SK_DIFF_EQ,Higher-order linear ODEs,10
+MOD_MA103_06,MA103,SK_DIFF_EQ,Systems of ODEs and series solutions,8
+MOD_MA104_01,MA104,SK_DM_COMB,Logic and proof techniques,8
+MOD_MA104_02,MA104,SK_DM_COMB,"Sets, relations and functions",8
+MOD_MA104_03,MA104,SK_DM_COMB,"Counting, permutations and recurrences",10
+MOD_MA104_04,MA104,SK_DM_COMB,Graph theory fundamentals,10
+MOD_MA104_05,MA104,SK_DM_COMB,Algebraic structures and lattices,6
+MOD_MA201_01,MA201,SK_PROB_STOCH,Probability axioms and conditional probability,8
+MOD_MA201_02,MA201,SK_PROB_STOCH,Random variables and distributions,10
+MOD_MA201_03,MA201,SK_PROB_STOCH,"Expectation, moments and limit theorems",8
+MOD_MA201_04,MA201,SK_PROB_STOCH,Joint distributions and correlation,8
+MOD_MA201_05,MA201,SK_STATS_INF,Sampling and point estimation,8
+MOD_MA201_06,MA201,SK_STATS_INF,Hypothesis testing and confidence intervals,8
+MOD_MA411_01,MA411,SK_REAL_ANALYSIS,Real number system and completeness,8
+MOD_MA411_02,MA411,SK_REAL_ANALYSIS,Sequences and series of real numbers,10
+MOD_MA411_03,MA411,SK_REAL_ANALYSIS,Continuity and uniform continuity,8
+MOD_MA411_04,MA411,SK_REAL_ANALYSIS,Differentiation and Riemann integration,10
+MOD_MA411_05,MA411,SK_REAL_ANALYSIS,Sequences and series of functions,8
+MOD_MA204_01,MA204,SK_NUM_METHODS,Floating-point arithmetic and error analysis,6
+MOD_MA204_02,MA204,SK_NUM_METHODS,Root-finding methods,8
+MOD_MA204_03,MA204,SK_NUM_METHODS,Interpolation and approximation,8
+MOD_MA204_04,MA204,SK_NUM_METHODS,Numerical differentiation and integration,8
+MOD_MA204_05,MA204,SK_NUM_METHODS,Direct and iterative linear solvers,10
+MOD_MA204_06,MA204,SK_NUM_METHODS,Numerical solution of ODEs,8
+MOD_MA205_01,MA205,SK_PROG,Programming for computational mathematics,6
+MOD_MA205_02,MA205,SK_NUM_METHODS,Implementing root-finding and interpolation,6
+MOD_MA205_03,MA205,SK_NUM_METHODS,Matrix computations and linear systems,6
+MOD_MA205_04,MA205,SK_NUM_METHODS,Numerical integration and ODE solvers,6
+MOD_MA426_01,MA426,SK_TOC_COMP,Finite automata and regular languages,10
+MOD_MA426_02,MA426,SK_TOC_COMP,Context-free grammars and pushdown automata,10
+MOD_MA426_03,MA426,SK_TOC_COMP,Turing machines and computability,10
+MOD_MA426_04,MA426,SK_TOC_COMP,Decidability and the halting problem,8
+MOD_MA426_05,MA426,SK_TOC_COMP,"Complexity classes P, NP and NP-completeness",10
+MOD_MA514_01,MA514,SK_DSA,Asymptotic analysis and recurrences,8
+MOD_MA514_02,MA514,SK_DSA,Divide and conquer,8
+MOD_MA514_03,MA514,SK_DSA,Greedy algorithms,8
+MOD_MA514_04,MA514,SK_DSA,Dynamic programming,10
+MOD_MA514_05,MA514,SK_DSA,Graph algorithms,10
+MOD_MA514_06,MA514,SK_TOC_COMP,NP-completeness and approximation,8
+MOD_MA301_01,MA301,SK_DM_COMB,"Groups, rings and fields",10
+MOD_MA301_02,MA301,SK_DM_COMB,Polynomial rings and Groebner bases,10
+MOD_MA301_03,MA301,SK_CRYPTO_NUM,Finite fields and their arithmetic,8
+MOD_MA301_04,MA301,SK_CRYPTO_NUM,Integer factorisation and primality testing,8
+MOD_MA301_05,MA301,SK_LINALG,Computations with matrices over rings,8
+MOD_MA302_01,MA302,SK_OPTIMIZATION,Linear programming and the simplex method,10
+MOD_MA302_02,MA302,SK_OPTIMIZATION,Duality and sensitivity analysis,8
+MOD_MA302_03,MA302,SK_OPTIMIZATION,Transportation and assignment problems,8
+MOD_MA302_04,MA302,SK_OPTIMIZATION,Unconstrained nonlinear optimisation,10
+MOD_MA302_05,MA302,SK_OPTIMIZATION,Constrained optimisation and KKT conditions,10
+MOD_MA303_01,MA303,SK_PROG,Programming for optimisation problems,6
+MOD_MA303_02,MA303,SK_OPTIMIZATION,Implementing linear programming algorithms,8
+MOD_MA303_03,MA303,SK_OPTIMIZATION,Implementing gradient-based methods,8
+MOD_MA303_04,MA303,SK_PROG,Solving and validating computational problems,6
+MOD_MA515_01,MA515,SK_STATS_INF,Data exploration and visualisation,8
+MOD_MA515_02,MA515,SK_STATS_INF,Probability and statistical inference for data,10
+MOD_MA515_03,MA515,SK_LINALG,Linear algebra for data: PCA and SVD,10
+MOD_MA515_04,MA515,SK_ML,Regression and classification basics,10
+MOD_MA515_05,MA515,SK_ML,Clustering and unsupervised learning,8
+MOD_MA515_06,MA515,SK_PROG,Data science programming and tooling,6
+MOD_TBD101_01,TBD101,SK_PROG,Programming fundamentals and problem solving,8
+MOD_TBD101_02,TBD101,SK_PROG,"Control flow, functions and recursion",8
+MOD_TBD101_03,TBD101,SK_PROG,"Arrays, strings and pointers",10
+MOD_TBD101_04,TBD101,SK_DSA,"Linked lists, stacks and queues",10
+MOD_TBD101_05,TBD101,SK_DSA,"Trees, searching and sorting",10
+MOD_TBD102_01,TBD102,SK_PROD_DES,Tinkering and hands-on prototyping,6
+MOD_TBD102_02,TBD102,SK_PROD_DES,CAD modelling for 3D printing,8
+MOD_TBD102_03,TBD102,SK_PROD_DES,3D printing workflow and materials,8
+MOD_TBD102_04,TBD102,SK_PROD_DES,"Build, test and iterate a mini project",8
+MOD_TBD102_05,TBD102,SK_TECH_WRITE,Documenting and presenting a prototype,6
+MOD_TBD103_01,TBD103,SK_TECH_WRITE,Interactional and communication skills,8
+MOD_TBD103_02,TBD103,SK_ETHICS_APT,Normative enquiry and ethics,8
+MOD_TBD103_03,TBD103,SK_ETHICS_APT,Behavioural resilience and self-development,8
+MOD_TBD103_04,TBD103,SK_HIST_SOC,"Culture, society and Indian knowledge systems",8
+MOD_TBD105_01,TBD105,SK_TECH_WRITE,"Verbal, written and presentation skills",6
+MOD_TBD105_02,TBD105,SK_ETHICS_APT,Emotional intelligence and self-awareness,6
+MOD_TBD105_03,TBD105,SK_ETHICS_APT,"Ethics, values and professional conduct",6
+MOD_TBD105_04,TBD105,SK_ENTR_FIN,Financial and digital literacy,6
+MOD_AI100_01,AI100,SK_PROG,Python and data handling,8
+MOD_AI100_02,AI100,SK_STATS_INF,Data exploration and visualisation,8
+MOD_AI100_03,AI100,SK_STATS_INF,Statistics for data science,8
+MOD_AI100_04,AI100,SK_ML,Supervised learning,10
+MOD_AI100_05,AI100,SK_ML,Unsupervised learning,8
+MOD_AI100_06,AI100,SK_ETHICS_APT,AI applications and responsible use,6
+MOD_TBD201_01,TBD201,SK_TECH_WRITE,Communication and interaction,8
+MOD_TBD201_02,TBD201,SK_ETHICS_APT,Normative enquiry and values,8
+MOD_TBD201_03,TBD201,SK_HIST_SOC,"Society, culture and performing arts",8
+MOD_TBD201_04,TBD201,SK_ETHICS_APT,Basic analytical reasoning,8
+MOD_TBD203_01,TBD203,SK_TECH_WRITE,Public speaking and presentation,6
+MOD_TBD203_02,TBD203,SK_ETHICS_APT,Legal literacy and professional conduct,6
+MOD_TBD203_03,TBD203,SK_ENTR_FIN,Financial literacy,6
+MOD_TBD203_04,TBD203,SK_ETHICS_APT,Well-being and self-development,6
+MOD_TBD301_01,TBD301,SK_DSA,"Arrays, linked lists, stacks and queues",8
+MOD_TBD301_02,TBD301,SK_DSA,Trees and binary search trees,10
+MOD_TBD301_03,TBD301,SK_DSA,Heaps and priority queues,8
+MOD_TBD301_04,TBD301,SK_DSA,Hashing,8
+MOD_TBD301_05,TBD301,SK_DSA,Graph representations and traversals,10
+MOD_TBD301_06,TBD301,SK_PROG,"Implementing data structures, sorting and searching",8
+MOD_EE201_01,EE201,SK_DIFF_EQ,Continuous and discrete-time signals and systems,8
+MOD_EE201_02,EE201,SK_DIFF_EQ,LTI systems and convolution,10
+MOD_EE201_03,EE201,SK_REAL_ANALYSIS,Fourier series and Fourier transform,10
+MOD_EE201_04,EE201,SK_DIFF_EQ,Laplace and Z-transforms,10
+MOD_EE201_05,EE201,SK_NUM_METHODS,Sampling and discrete Fourier transform,8
+MOD_TBD302_01,TBD302,SK_ECON_POL,Business and markets,8
+MOD_TBD302_02,TBD302,SK_ENTR_FIN,Entrepreneurial thinking,8
+MOD_TBD302_03,TBD302,SK_HIST_SOC,Society and culture,8
+MOD_TBD302_04,TBD302,SK_ETHICS_APT,Leadership and advanced analytical enquiry,8
+MOD_TBD401_01,TBD401,SK_LINALG,Linear algebra for data: SVD and PCA,10
+MOD_TBD401_02,TBD401,SK_PROB_STOCH,Probability and high-dimensional geometry,8
+MOD_TBD401_03,TBD401,SK_STATS_INF,Statistical estimation and inference,8
+MOD_TBD401_04,TBD401,SK_OPTIMIZATION,Optimisation for learning,8
+MOD_TBD401_05,TBD401,SK_ML,Learning theory foundations,8
+MOD_TBD402_01,TBD402,SK_PROG,Programming practice for data science,6
+MOD_TBD402_02,TBD402,SK_STATS_INF,Implementing statistical methods,6
+MOD_TBD402_03,TBD402,SK_LINALG,Matrix computations for data analysis,6
+MOD_TBD402_04,TBD402,SK_ML,Implementing basic learning algorithms,6
+MOD_TBD403_01,TBD403,SK_DB,Relational model and relational algebra,8
+MOD_TBD403_02,TBD403,SK_DB,SQL queries and programming,10
+MOD_TBD403_03,TBD403,SK_DB,ER modelling and normalisation,8
+MOD_TBD403_04,TBD403,SK_DB,Indexing and query processing,8
+MOD_TBD403_05,TBD403,SK_DB,Transactions and concurrency control,10
+MOD_TBD403_06,TBD403,SK_DB,NoSQL and modern data stores,6
+MOD_TBD404_01,TBD404,SK_ECON_POL,Economics and market behaviour,8
+MOD_TBD404_02,TBD404,SK_ENTR_FIN,Entrepreneurship and venture basics,8
+MOD_TBD404_03,TBD404,SK_HIST_SOC,"Culture, literature and society",8
+MOD_TBD404_04,TBD404,SK_ETHICS_APT,Leadership and professional ethics,8
+MOD_TBD501_01,TBD501,SK_ML,Regression and classification,10
+MOD_TBD501_02,TBD501,SK_ML,"Model evaluation, overfitting and regularisation",8
+MOD_TBD501_03,TBD501,SK_ML,Tree-based and ensemble methods,8
+MOD_TBD501_04,TBD501,SK_ML,Unsupervised learning and dimensionality reduction,8
+MOD_TBD501_05,TBD501,SK_ML,Introduction to AI: search and decision making,8
+MOD_TBD501_06,TBD501,SK_PROG,Machine learning lab practice,8
+MOD_TBD601_01,TBD601,SK_DL,Neural networks and backpropagation,10
+MOD_TBD601_02,TBD601,SK_DL,Optimisation and regularisation for deep networks,8
+MOD_TBD601_03,TBD601,SK_DL,Convolutional neural networks,8
+MOD_TBD601_04,TBD601,SK_DL,Sequence models and attention,10
+MOD_TBD601_05,TBD601,SK_DL,Generative models,8
+MOD_TBD601_06,TBD601,SK_PROG,Deep learning lab practice,8
+MOD_TBD602_01,TBD602,SK_RES_LIT,Problem formulation and literature survey,8
+MOD_TBD602_02,TBD602,SK_SWE,Design and implementation,12
+MOD_TBD602_03,TBD602,SK_SWE,Testing and validation,8
+MOD_TBD602_04,TBD602,SK_TECH_WRITE,Report writing and presentation,6
+MOD_TBD650_01,TBD650,SK_SWE,Onboarding and problem scoping,6
+MOD_TBD650_02,TBD650,SK_SWE,Hands-on industrial or research work,12
+MOD_TBD650_03,TBD650,SK_ETHICS_APT,Professional practice and teamwork,6
+MOD_TBD650_04,TBD650,SK_TECH_WRITE,Internship report and viva,6
+MOD_TBD701_01,TBD701,SK_RES_LIT,Literature review and gap identification,10
+MOD_TBD701_02,TBD701,SK_RES_LIT,Problem definition with objectives and constraints,8
+MOD_TBD701_03,TBD701,SK_SWE,Methodology and system design,10
+MOD_TBD701_04,TBD701,SK_SWE,Initial implementation,12
+MOD_TBD701_05,TBD701,SK_TECH_WRITE,Interim report and presentation,6
+MOD_TBD801_01,TBD801,SK_SWE,Extended implementation and experiments,12
+MOD_TBD801_02,TBD801,SK_SIM_MODEL,Validation and analysis of results,10
+MOD_TBD801_03,TBD801,SK_RES_LIT,Positioning results against prior work,8
+MOD_TBD801_04,TBD801,SK_TECH_WRITE,Dissertation writing,10
+MOD_TBD801_05,TBD801,SK_TECH_WRITE,Final presentation and defence,6
+MOD_MA605_01,MA605,SK_DIFF_EQ,One-dimensional flows and bifurcations,8
+MOD_MA605_02,MA605,SK_DIFF_EQ,Phase plane analysis and stability,10
+MOD_MA605_03,MA605,SK_DIFF_EQ,Limit cycles and Hopf bifurcation,8
+MOD_MA605_04,MA605,SK_SIM_MODEL,Chaos and strange attractors,10
+MOD_MA605_05,MA605,SK_SIM_MODEL,Numerical simulation of nonlinear systems,6
+MOD_MA608_01,MA608,SK_REAL_ANALYSIS,Normed and Banach spaces,10
+MOD_MA608_02,MA608,SK_REAL_ANALYSIS,Hilbert spaces and orthogonality,10
+MOD_MA608_03,MA608,SK_LINALG,Bounded linear operators and adjoints,10
+MOD_MA608_04,MA608,SK_LINALG,Compact operators,8
+MOD_MA608_05,MA608,SK_LINALG,Spectral theory of operators,10
+MOD_MA610_01,MA610,SK_REAL_ANALYSIS,Sigma-algebras and measures,8
+MOD_MA610_02,MA610,SK_REAL_ANALYSIS,Lebesgue measure,10
+MOD_MA610_03,MA610,SK_REAL_ANALYSIS,Measurable functions,8
+MOD_MA610_04,MA610,SK_REAL_ANALYSIS,Lebesgue integration,10
+MOD_MA610_05,MA610,SK_REAL_ANALYSIS,Convergence theorems,8
+MOD_MA610_06,MA610,SK_REAL_ANALYSIS,Product measures and Fubini's theorem,8
+MOD_MA614_01,MA614,SK_LINALG,Matrix factorisations: LU and QR,8
+MOD_MA614_02,MA614,SK_LINALG,Singular value decomposition and least squares,10
+MOD_MA614_03,MA614,SK_LINALG,Eigenvalue problems and Jordan form,10
+MOD_MA614_04,MA614,SK_LINALG,Matrix norms and perturbation theory,8
+MOD_MA614_05,MA614,SK_LINALG,Positive definite and structured matrices,8
+MOD_MA614_06,MA614,SK_NUM_METHODS,Applications: PCA and iterative methods,8
+MOD_MA615_01,MA615,SK_CRYPTO_NUM,Divisibility and the Euclidean algorithm,8
+MOD_MA615_02,MA615,SK_CRYPTO_NUM,Congruences and the Chinese remainder theorem,8
+MOD_MA615_03,MA615,SK_CRYPTO_NUM,Primes and arithmetic functions,8
+MOD_MA615_04,MA615,SK_CRYPTO_NUM,Quadratic residues and reciprocity,10
+MOD_MA615_05,MA615,SK_DM_COMB,Diophantine equations,8
+MOD_MA616_01,MA616,SK_PROG,Data collection and cleaning,6
+MOD_MA616_02,MA616,SK_STATS_INF,Exploratory analysis and visualisation,8
+MOD_MA616_03,MA616,SK_STATS_INF,Statistical inference and sampling,8
+MOD_MA616_04,MA616,SK_ML,Regression models,10
+MOD_MA616_05,MA616,SK_ML,Classification and clustering,10
+MOD_MA616_06,MA616,SK_PROG,Data science lab practice,8
+MOD_MA617_01,MA617,SK_DM_COMB,"Graphs, paths, cycles and connectivity",8
+MOD_MA617_02,MA617,SK_DM_COMB,Trees and spanning trees,8
+MOD_MA617_03,MA617,SK_DM_COMB,Matchings and Hall's theorem,8
+MOD_MA617_04,MA617,SK_DM_COMB,Graph colouring,10
+MOD_MA617_05,MA617,SK_DM_COMB,Planar graphs,8
+MOD_MA617_06,MA617,SK_DM_COMB,Network flows,8
+MOD_MA620_01,MA620,SK_DM_COMB,Logic and proof techniques,8
+MOD_MA620_02,MA620,SK_DM_COMB,"Sets, relations and functions",8
+MOD_MA620_03,MA620,SK_DM_COMB,Counting and recurrence relations,10
+MOD_MA620_04,MA620,SK_DM_COMB,Generating functions,8
+MOD_MA620_05,MA620,SK_DM_COMB,Graphs and trees,10
+MOD_MA621_01,MA621,SK_OPTIMIZATION,Functionals and first variation,8
+MOD_MA621_02,MA621,SK_OPTIMIZATION,Euler-Lagrange equation,10
+MOD_MA621_03,MA621,SK_OPTIMIZATION,Constrained variational problems,8
+MOD_MA621_04,MA621,SK_REAL_ANALYSIS,Direct methods in the calculus of variations,8
+MOD_MA621_05,MA621,SK_DIFF_EQ,Applications in mechanics and geometry,8
+MOD_MA622_01,MA622,SK_DM_COMB,Enumeration and counting techniques,8
+MOD_MA622_02,MA622,SK_DM_COMB,Generating functions,8
+MOD_MA622_03,MA622,SK_DM_COMB,Inclusion-exclusion and recurrences,8
+MOD_MA622_04,MA622,SK_DM_COMB,Polya counting and Burnside's lemma,8
+MOD_MA622_05,MA622,SK_DM_COMB,Extremal and Ramsey theory,10
+MOD_MA623_01,MA623,SK_DM_COMB,Knot diagrams and Reidemeister moves,8
+MOD_MA623_02,MA623,SK_DM_COMB,Knot invariants and colourability,10
+MOD_MA623_03,MA623,SK_DM_COMB,Braids and links,8
+MOD_MA623_04,MA623,SK_LINALG,Seifert matrices and the Alexander polynomial,10
+MOD_MA623_05,MA623,SK_DM_COMB,Jones and bracket polynomials,10
+MOD_MA624_01,MA624,SK_LINALG,Linear codes and generator matrices,8
+MOD_MA624_02,MA624,SK_DM_COMB,Error detection and correction bounds,8
+MOD_MA624_03,MA624,SK_CRYPTO_NUM,Finite fields for coding,8
+MOD_MA624_04,MA624,SK_CRYPTO_NUM,Cyclic codes and BCH codes,8
+MOD_MA624_05,MA624,SK_CRYPTO_NUM,Classical and symmetric ciphers,8
+MOD_MA624_06,MA624,SK_CRYPTO_NUM,Public-key cryptography and RSA,10
+MOD_MA625_01,MA625,SK_OPTIMIZATION,Euler-Lagrange equations and extremals,10
+MOD_MA625_02,MA625,SK_OPTIMIZATION,Constrained variational problems,8
+MOD_MA625_03,MA625,SK_DIFF_EQ,Fredholm integral equations,10
+MOD_MA625_04,MA625,SK_DIFF_EQ,Volterra integral equations,8
+MOD_MA625_05,MA625,SK_REAL_ANALYSIS,Hilbert-Schmidt theory and eigenfunction expansions,8
+MOD_MA625_06,MA625,SK_NUM_METHODS,Numerical solution of integral equations,6
+MOD_MA626_01,MA626,SK_DM_COMB,Proof techniques and problem-solving heuristics,8
+MOD_MA626_02,MA626,SK_DM_COMB,Combinatorics and number theory problems,10
+MOD_MA626_03,MA626,SK_REAL_ANALYSIS,Analysis and calculus problems,10
+MOD_MA626_04,MA626,SK_LINALG,Linear algebra problems,8
+MOD_MA626_05,MA626,SK_TECH_WRITE,Writing rigorous solutions,6
+MOD_MA628_01,MA628,SK_FIN_MATH,"Options, futures and no-arbitrage pricing",8
+MOD_MA628_02,MA628,SK_FIN_MATH,Binomial option pricing model,8
+MOD_MA628_03,MA628,SK_PROB_STOCH,Brownian motion and Ito calculus,10
+MOD_MA628_04,MA628,SK_FIN_MATH,Black-Scholes model and Greeks,10
+MOD_MA628_05,MA628,SK_NUM_METHODS,Finite difference methods for option pricing,8
+MOD_MA628_06,MA628,SK_SIM_MODEL,Monte Carlo simulation lab,8
+MOD_MA629_01,MA629,SK_DM_COMB,Fuzzy sets and operations,8
+MOD_MA629_02,MA629,SK_DM_COMB,Fuzzy relations and fuzzy logic,8
+MOD_MA629_03,MA629,SK_DM_COMB,Fuzzy arithmetic,6
+MOD_MA629_04,MA629,SK_ML,Fuzzy inference systems,10
+MOD_MA629_05,MA629,SK_SIM_MODEL,Fuzzy control applications,8
+MOD_MA630_01,MA630,SK_STATS_INF,Descriptive statistics and sampling distributions,8
+MOD_MA630_02,MA630,SK_STATS_INF,Estimation and confidence intervals,8
+MOD_MA630_03,MA630,SK_STATS_INF,Hypothesis testing,10
+MOD_MA630_04,MA630,SK_STATS_INF,Regression analysis,10
+MOD_MA630_05,MA630,SK_STATS_INF,ANOVA and design of experiments,8
+MOD_MA630_06,MA630,SK_STATS_INF,Non-parametric methods,6
+MOD_MA631_01,MA631,SK_DB,Big data concepts and architecture,8
+MOD_MA631_02,MA631,SK_DB,Distributed storage and HDFS,8
+MOD_MA631_03,MA631,SK_PROG,MapReduce programming,10
+MOD_MA631_04,MA631,SK_DB,NoSQL and data processing frameworks,10
+MOD_MA631_05,MA631,SK_DSA,Stream and graph processing,8
+MOD_MA631_06,MA631,SK_ML,Large-scale machine learning,8
+MOD_MA632_01,MA632,SK_REAL_ANALYSIS,Differentiation in R^n and the inverse function theorem,10
+MOD_MA632_02,MA632,SK_REAL_ANALYSIS,Submanifolds of R^n,8
+MOD_MA632_03,MA632,SK_REAL_ANALYSIS,Tangent spaces and vector fields,10
+MOD_MA632_04,MA632,SK_REAL_ANALYSIS,Differential forms,10
+MOD_MA632_05,MA632,SK_REAL_ANALYSIS,Integration on manifolds and Stokes' theorem,10
+MOD_MA633_01,MA633,SK_DIFF_EQ,Heat equation and the maximum principle,8
+MOD_MA633_02,MA633,SK_DIFF_EQ,Wave equation and energy methods,8
+MOD_MA633_03,MA633,SK_DIFF_EQ,Semigroup theory,10
+MOD_MA633_04,MA633,SK_REAL_ANALYSIS,Sobolev spaces and weak solutions,10
+MOD_MA633_05,MA633,SK_DIFF_EQ,Nonlinear evolution equations,10
+MOD_MA633_06,MA633,SK_DIFF_EQ,Well-posedness and long-time behaviour,8
+MOD_MA634_01,MA634,SK_FIN_MATH,Types of financial risk,6
+MOD_MA634_02,MA634,SK_FIN_MATH,Value at Risk and expected shortfall,10
+MOD_MA634_03,MA634,SK_STATS_INF,Volatility modelling,8
+MOD_MA634_04,MA634,SK_FIN_MATH,Credit risk models,8
+MOD_MA634_05,MA634,SK_PROB_STOCH,Portfolio risk and hedging,8
+MOD_MA634_06,MA634,SK_STATS_INF,Backtesting and regulatory frameworks,6
+MOD_MA635_01,MA635,SK_REAL_ANALYSIS,Parametrised curves and arc length,8
+MOD_MA635_02,MA635,SK_REAL_ANALYSIS,"Curvature, torsion and Frenet frames",8
+MOD_MA635_03,MA635,SK_REAL_ANALYSIS,Surfaces and the first fundamental form,10
+MOD_MA635_04,MA635,SK_LINALG,Gauss map and second fundamental form,10
+MOD_MA635_05,MA635,SK_REAL_ANALYSIS,Gaussian and mean curvature,8
+MOD_MA635_06,MA635,SK_REAL_ANALYSIS,Geodesics,8
+MOD_MA636_01,MA636,SK_TOC_COMP,Fixed-parameter tractability,8
+MOD_MA636_02,MA636,SK_DSA,Kernelization,8
+MOD_MA636_03,MA636,SK_DSA,Bounded search trees,8
+MOD_MA636_04,MA636,SK_DSA,Treewidth and dynamic programming,10
+MOD_MA636_05,MA636,SK_DM_COMB,Colour coding and algebraic techniques,8
+MOD_MA636_06,MA636,SK_TOC_COMP,Parameterized hardness and the W-hierarchy,8
+MOD_MA637_01,MA637,SK_ML,Machine learning and neural network basics,8
+MOD_MA637_02,MA637,SK_OPTIMIZATION,Automatic differentiation and optimisation,8
+MOD_MA637_03,MA637,SK_DL,Physics-informed neural networks,10
+MOD_MA637_04,MA637,SK_DL,Neural operators and surrogate models,10
+MOD_MA637_05,MA637,SK_DIFF_EQ,Machine learning for differential equations,8
+MOD_MA637_06,MA637,SK_NUM_METHODS,Error analysis and numerical validation,6
+MOD_MA639_01,MA639,SK_LINALG,Lie algebras: definitions and examples,8
+MOD_MA639_02,MA639,SK_LINALG,"Ideals, homomorphisms and solvability",8
+MOD_MA639_03,MA639,SK_LINALG,Nilpotent algebras: Engel's and Lie's theorems,10
+MOD_MA639_04,MA639,SK_LINALG,Semisimple algebras and the Killing form,10
+MOD_MA639_05,MA639,SK_LINALG,Representations of sl(2),10
+MOD_MA639_06,MA639,SK_LINALG,Root systems,10
+MOD_MA703_01,MA703,SK_DIFF_EQ,Classification and analysis of PDEs,8
+MOD_MA703_02,MA703,SK_NUM_METHODS,Finite differences for elliptic PDEs,8
+MOD_MA703_03,MA703,SK_NUM_METHODS,Finite differences for parabolic and hyperbolic PDEs,10
+MOD_MA703_04,MA703,SK_NUM_METHODS,"Stability, consistency and convergence",8
+MOD_MA703_05,MA703,SK_NUM_METHODS,Finite element method basics,10
+MOD_MA703_06,MA703,SK_PROG,Computational lab implementations,8
+MOD_MA709_01,MA709,SK_CRYPTO_NUM,Number fields and rings of integers,10
+MOD_MA709_02,MA709,SK_CRYPTO_NUM,Dedekind domains and ideal factorisation,10
+MOD_MA709_03,MA709,SK_CRYPTO_NUM,Ideal class group and finiteness,8
+MOD_MA709_04,MA709,SK_CRYPTO_NUM,Units and Dirichlet's unit theorem,8
+MOD_MA709_05,MA709,SK_DM_COMB,Prime splitting and ramification,8
+MOD_MA717_01,MA717,SK_REAL_ANALYSIS,Sobolev spaces,10
+MOD_MA717_02,MA717,SK_DIFF_EQ,Weak solutions of elliptic PDEs,10
+MOD_MA717_03,MA717,SK_DIFF_EQ,Regularity theory,8
+MOD_MA717_04,MA717,SK_DIFF_EQ,Variational methods for existence,8
+MOD_MA717_05,MA717,SK_DIFF_EQ,Nonlinear PDEs,10
+MOD_MA718_01,MA718,SK_OPTIMIZATION,Normal-form games and Nash equilibrium,8
+MOD_MA718_02,MA718,SK_OPTIMIZATION,Evolutionarily stable strategies,8
+MOD_MA718_03,MA718,SK_DIFF_EQ,Replicator dynamics,10
+MOD_MA718_04,MA718,SK_PROB_STOCH,Stochastic evolutionary dynamics,10
+MOD_MA718_05,MA718,SK_SIM_MODEL,Games on networks and structured populations,8
+MOD_MA718_06,MA718,SK_SIM_MODEL,Applications in biology and economics,6
